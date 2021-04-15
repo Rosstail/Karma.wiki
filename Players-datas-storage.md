@@ -7,7 +7,7 @@ data-save-delay: 300 #in seconds 300 seconds = 5 minutes
 ```
 * When player disconnect
 
-Then, if you want to edit the players data directly on file/database, do it only when they are disconnected, else, the updates will override your edits.
+Then, if you want to edit the players data directly on file/database, do it only when they are disconnected: else, the updates will override your edits.
 
 ***
 LOCAL FILES :
