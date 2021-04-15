@@ -1,6 +1,4 @@
-Config.yml explainations
-
-Default and example config.yml
+Default config.yml
 
 ```yaml
 mysql:
