@@ -26,7 +26,7 @@ previous-tier: tier+1 #previous tier of player
 It is advised to use local files only for some tests or when the server is played with a small amount of people : a big amount of files can slow down the whole plugin.
 
 ***
-DATABASE
+DATABASE :
 
 To save the players data on database, you must edit the config.yml as it follows:
 ```yaml
