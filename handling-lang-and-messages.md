@@ -1,3 +1,20 @@
+Language files are stored in the `plugins/Karma/lang/` folder. You can create your own language file in this folder.
+
+To change the language in the config, or change how the messages are sent, change these lines in the config.yml :
+```yaml
+#config.yml
+general:
+  lang: <String> #set the name of the language file. As example, "en_EN" or "fr_FR"
+  decimal-number-to-show: <int> #The amount of digit for decimal numbers
+  delay-between-hit-messages: <int> #The delay while the attacker can't receive messages on hit
+  delay-between-kill-messages: <int> #The delay while the attacker can't receive messages on kill
+  use-action-bar-on-actions: <boolean> #send fight messages on actionbar instead of chat
+```
+
+***
+
+Here's an example of how the language files are writed.
+
 ```yaml
 #en_EN.yml
 by-player-only: "[Karma] This command must be send by a player."
@@ -24,3 +41,9 @@ help:
     - "&6/karma remove [player] [value] &8: &rsubstract the specified value from the targeted player karma"
     - "&6/karma reset [player] &8: &rSet the targeted player karma to the default one."
 ```
+
+Note that you can use local placeholders on almost every lines. placeholders are: 
+* <PLAYER>
+* <KARMA>
+* <TIER>
+* <PERMISSION> : can be only used on `permission-denied`
