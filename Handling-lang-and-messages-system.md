@@ -42,8 +42,9 @@ help:
     - "&6/karma reset [player] &8: &rSet the targeted player karma to the default one."
 ```
 
-Note that you can use local placeholders on almost every lines. placeholders are: 
-* <PLAYER>
-* <KARMA>
-* <TIER>
-* <PERMISSION> : can be only used on `permission-denied`
+Note that you can use local placeholders on almost every lines. placeholders are:
+
+* `<PLAYER>`
+* `<KARMA>`
+* `<TIER>`
+* `<PERMISSION>` : can be only used on `permission-denied` message.
