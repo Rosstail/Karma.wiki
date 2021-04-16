@@ -1,88 +1,47 @@
-Writed ATM
+While karma is just a numerical value, it is mostly used for the Tier system. You can make it as Wanted Level in GTA, Light vs Dark sides of the Force, alignement (Good, Neutral, Evil) like in DnD. Each tier can have some comportment.
 
 ```yaml
+#config.yml
 tiers:
-  tier-3:
-    display: "&f[&4Criminal&f]&r"
-    minimum: -300000
-    maximum: -150000
+  tier-1: #identifier
+    display: <String>
+    minimum: <double>
+    maximum: <double>
     join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &8is the baddest <TIER>."
-      - "me another command"
-      - "<@>me command from console"
+      - <String>
+      - <String>
+      etc...
+    join-on-up-commands: #useless if it is the tier with the lower karma amounts
+      - <String>
+      etc...
+    join-on-down-commands: #useless if it is the tier with the higher karma amounts
+      - <String>
+      etc...
     killed-commands:
-      - "<@>jail <PLAYER> gta-jail 3600"
-      - "<@>broadcast <PLAYER> &ahas been arrested !"
-  tier-2:
-    display: "&f[&cVillain&f]&r"
-    minimum: -149999
-    maximum:  -30000
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &cis really bad."
-      - "me &cseriously guys."
-    join-on-up-commands:
-      - "me I'm not the most wanted anymore... Better !"
-    join-on-down-commands:
-      - "me I've made a big raberry today, ahah !"
-    killed-commands:
-      - "<@>jail <PLAYER> gta-jail 1800"
-      - "<@>broadcast <PLAYER> &ahas been arrested !"
-  tier-1:
-    display: "&f[&eThug&f]&r"
-    minimum:  -29999
-    maximum:   -5000
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &eis not gentle."
-    join-on-up-commands:
-      - "me But I'm better than some guys !"
-    join-on-down-commands:
-      - "me But this wasn't me !"
-  tier_0:
-    display: "&f[&7Civilian&f]&r"
-    minimum:   -4999
-    maximum:    4999
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &7is the neutral neutral alignment."
-      - "<@>me &6<PLAYER> &aHey ! Your karma is &6<KARMA> &r!"
-    join-on-up-commands:
-      - "me I'm not a thug anymore !"
-    join-on-down-commands:
-      - "me I've made some mistakes, back to normal."
-  tier+1:
-    display: "&f[&aVigilante&f]&r"
-    minimum:    5000
-    maximum:   29999
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &ais now a good guy who likes Streets of Rage games serie."
-      - "me &ais a test, it will be sent by player."
-      - "<@>me must not be sent by player but by console."
-    join-on-up-commands:
-      - "me I'm a good guy !"
-    join-on-down-commands:
-      - "me I just loss my sheriff star..."
-  tier+2:
-    display: "&f[&bSheriff&f]&r"
-    minimum:   30000
-    maximum:  149999
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &bhas right to kill anyone who mess him, yes."
-    join-on-up-commands:
-      - "me I AM THE LAW ! DROP YOU WEAPONS !"
-    join-on-down-commands:
-      - "me Heroes ? Nah."
-  tier+3:
-    display: "&f[&6Hero&f]&r"
-    minimum:  150000
-    maximum:  300000
-    join-commands:
-      - "<MESSAGE> &6<PLAYER>&r, you are now a <TIER> &r!"
-      - "me &6is the hero !"
-      - "me &6another command !"
-      - "<@>me You can create an infinite amount of join-commands and tiers !"
+      - <String>
+      etc...
+  etc...
 ```
+
+***
+HOW DOES IT WORK ?
+
+Note that the tiers are read and listed following the order in config.
+
+`minimum` and `maximum` are values to reach and stay in the specific tier.
+
+Everytime the player get his karma changed, the plugin will check if the new karma amount will stay in his tier or change to another one.
+When the player changes karma, some commands can be thrown depending or not of how he managed to reach the tier:
+* `join-commands` : No matter how the player joined this tier, the commands here will be launched.
+* `join-on-up-commands` : launch commands if the previous tier was listed before the new one.
+* `join-on-down-commands` : launch commands if the previous tier was listed after the new one.
+
+On specific tiers, if the player is killed by another one, the commands listed in `killed-commands` will trigger.
+
+***
+COMMANDS PLACEHOLDERS
+
+* `<@>` placed at the beginning of the line will send command from console instead of from player
+* `<PLAYER>` will be replaced by the player name
+* `<KARMA>` will be replaced by the player karma
+* `<TIER>` will be replaced by the player's tier.
