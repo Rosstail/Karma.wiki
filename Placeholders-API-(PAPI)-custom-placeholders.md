@@ -7,3 +7,4 @@ Karma provides some custom placeholders (linked to players) to PAPI plugin, to b
 * %karma_player_previous_tier% : Replaced by the previous tier identifier of the player
 * %karma_player_previous_tier_display% : Replaced by the previous tier display of the player
 * %karma_player_diff% : Difference between actual player karma and his previous karma value
+* %karma_player_last_attack% : Formatted like in the config.yml, display the last time the player attacked someone else. If the player never attacked someone, it will be displayed N/A
