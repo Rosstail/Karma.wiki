@@ -35,13 +35,27 @@ When the player changes karma, some commands can be thrown depending or not of h
 * `join-commands` : No matter how the player joined this tier, the commands here will be launched.
 * `join-on-up-commands` : launch commands if the previous tier was listed before the new one.
 * `join-on-down-commands` : launch commands if the previous tier was listed after the new one.
-
-On specific tiers, if the player is killed by another one, the commands listed in `killed-commands` will trigger.
+* `killed-commands` : launch commands when the player is killed by another. Please check the COMMANDS PLACEHOLDER section below.
 
 ***
-COMMANDS PLACEHOLDERS
+JOIN COMMANDS PLACEHOLDERS
 
-* `<@>` placed at the beginning of the line will send command from console instead of from player
-* `<PLAYER>` will be replaced by the player name
-* `<KARMA>` will be replaced by the player karma
-* `<TIER>` will be replaced by the player's tier.
+> Used on join-commands, join-on-up-commands, join-on-down-commands
+> Commands are sent by the console.
+
+* `%player% (At the beginning of line): The command will be sent by the player instead of the console. Else, it will be replaced by the player name
+* `%karma_player_karma%` : will be replaced by the player karma
+* `%karma_player_previous_karma%` : will be replaced by the previous player karma
+* `%karma_player_tier%` : Display the player tier identifier.
+* `%karma_player_tier_display%` : Display the player tier display.
+* `%karma_player_previous_tier%` : Display the player previous tier identifier.
+* `%karma_player_previous_tier_display%` : Display the previous player tier display.
+* `%karma_player_diff_karma%` : Display the difference between the actual and the previous karma amount
+
+KILLED COMMANDS PLACEHOLDERS
+
+> Used on killed-commands
+> You can use every placeholders on JOIN COMMANDS PLACEHOLDERS list, but you must replace "player" by "attacker" or "victim", examples:
+> `%karma_player_karma%` -> `%karma_victim_karma%`, `%karma_attacker_karma%`.
+
+* `%message%` : Placed at the beginning of the line, it will send a message to the victim. You can use this right behind an %attacker% or a %victim% to send the message to this player.
