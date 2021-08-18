@@ -14,4 +14,6 @@
 
 /karma reset <player>           : karma.reset (OP)     : Set the karma of targetted player to the default karma value.
 
+/karma calculate <expression>   : karma.calculate (OP) : Calculate an expression and send back the result.
+
                                 : karma.* (OP)         : Grants all permissions
