@@ -18,7 +18,12 @@ tiers:
       - <String>
       etc...
     killed-commands:
-      - <String>
+      commands:
+        - <String>
+      other-tier-1: #replace with another tier identifier
+        - <String>
+      other-tier-2: #replace with another tier identifier, etc
+        - <String>
       etc...
   etc...
 ```
