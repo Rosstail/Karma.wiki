@@ -1,0 +1,1 @@
+An API will be writed soon, providing the four firsts custom EventHandlers
