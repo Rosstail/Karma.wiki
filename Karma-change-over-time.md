@@ -14,9 +14,15 @@ overtime:
     decrease:
       value: <double> #ignored if not > 0
       limit: <double>
+      commands:
+        - <String>
+        - (etc)
     increase:
       value: <double> #ignored if not > 0
       limit: <double>
+      commands:
+        - <String>
+        - (etc)
 ```
 
 ***
@@ -30,6 +36,7 @@ The karma change over time starts like this for each player:
 4. Once the next delay is over, performing the karma changes
 5. Back to step 3 indefinitely until disconnection.
 
+This will also send commands.
 
 In practice, the step 1 starts on the player connexion and the whole system stops once he disconnect.
 Also, there is different ways to restart the system, no matter at which step it is:
