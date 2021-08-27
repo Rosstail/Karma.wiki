@@ -40,7 +40,9 @@ When the player changes karma, some commands can be thrown depending or not of h
 * `join-commands` : No matter how the player joined this tier, the commands here will be launched.
 * `join-on-up-commands` : launch commands if the previous tier was listed before the new one.
 * `join-on-down-commands` : launch commands if the previous tier was listed after the new one.
-* `killed-commands` : launch commands when the player is killed by another. Please check the COMMANDS PLACEHOLDER section below.
+* `killed-commands` : For everything inside, please check the COMMANDS PLACEHOLDER section below.
+* > `commands` : launch commands when the victim is killed by a player.
+* > `tier-identifier` : launch commands if the attacker is in this tier. You can add every tiers you want
 
 ***
 JOIN COMMANDS PLACEHOLDERS
@@ -59,7 +61,7 @@ JOIN COMMANDS PLACEHOLDERS
 
 KILLED COMMANDS PLACEHOLDERS
 
-> Used on killed-commands
+> Used on killed-commands (commands or tier by tier commands)
 > You can use every placeholders on JOIN COMMANDS PLACEHOLDERS list, but you must replace "player" by "attacker" or "victim", examples:
 > `%karma_player_karma%` -> `%karma_victim_karma%`, `%karma_attacker_karma%`.
 
