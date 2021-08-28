@@ -4,8 +4,8 @@ This section is made to handle karma changes and other comportments when players
 #config.yml
 pvp:
   # You can make your own expression
-  hit-reward-expression: <String> #(-1 * (<VICTIM_KARMA> + 3000) / 50)
-  kill-reward-expression: <String> #(-1 * (<VICTIM_KARMA> + 3000) / 10)
+  hit-reward-expression: <String> #(-1 * (%karma_victim_karma% + 3000) / 50)
+  kill-reward-expression: <String> #(-1 * (%karma_victim_karma% + 3000) / 10)
   crime-time: #if a player attacks another one, everybody can attack him back without karma changes (unless if the defender is an agressor)
     enable: <boolean>
     delay: <long> #delay in second that a player is an agressor.
