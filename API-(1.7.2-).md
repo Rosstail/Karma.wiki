@@ -1,1 +1,9 @@
-An API will be writed soon, providing the four firsts custom EventHandlers
+You can add Karma as a dependency in Maven projects by adding it as dependency in your dependencies:
+
+```
+<dependency>
+  <groupId>com.github.Rosstail</groupId>
+  <artifactId>karma</artifactId>
+  <version>VERSION</version>
+</dependency>
+```
