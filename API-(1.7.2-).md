@@ -4,6 +4,6 @@ You can add Karma as a dependency in Maven projects by adding it as dependency i
 <dependency>
   <groupId>com.github.Rosstail</groupId>
   <artifactId>karma</artifactId>
-  <version>VERSION</version>
+  <version>VERSION</version> <!--Minimum 1.7.2-->
 </dependency>
 ```
