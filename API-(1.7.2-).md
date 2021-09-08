@@ -16,7 +16,24 @@ You can add Karma as a dependency in Maven projects by adding it as dependency i
 
 **PLAYERDATA**
 Get the players info (karma, tier, etc)
+* `STATIC gets(Player)` - Returns the PlayerData instance of the player
 * `STATIC getPlayerList()` - Returns an Map with PlayerData as value from key Player
+* `getKarma()` - Returns the player actual karma
+* `setKarma(int)` - Set the player new karma
+* `getPreviousKarma()` - Returns the player previous karma
+* `setPreviousKarma(int)` - Set the player previous karma
+* `getTier()` - Returns the tier of player
+* `setTier(Tier)` - Set the tier of player
+* `getpreviousTier()` - Returns the previous tier of player
+* `setpreviousTier(Tier)` - Set the previous tier of player
+* `loadPlayerData()` - Replace the datas of player with players data drom database or local files
+* `initPlayerData()` - Create player data on database or local files
+* `updateData()` - Update player data on database or local files
+* `checkTier()` - Check if player must changed tier depending of his karma
+* `setUpdateDataTimer(int)` - Create a new timer to update players data on database/local files
+* `getLastAttack()` - Returns the player last aggression time
+* `setLastAttack()` - Sets the player last aggression to now
+
 ...
 
 **TIERMANAGER**
