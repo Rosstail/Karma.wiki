@@ -2,14 +2,20 @@
 
 You can add Karma as a dependency in Maven projects by adding it as dependency in your dependencies:
 
+POM.xml (maven)
 ```
 <dependency>
   <groupId>com.github.Rosstail</groupId>
   <artifactId>karma</artifactId>
   <version>VERSION</version> <!--Minimum 1.7.2-->
+  <scope>provided</scope>
 </dependency>
 ```
 
+Access :
+```
+    Karma karmaInstance = this.getServer().getPluginManager().getPlugin("Karma");
+```
 ***
 
 ## **METHODS**
