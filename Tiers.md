@@ -7,6 +7,11 @@ tiers:
     display: <String>
     minimum: <double>
     maximum: <double>
+    score:
+      tier-1: <double>
+      other-tier: <double>
+      none: <double> #If the victim does not have a tier
+      etc...
     join-commands:
       - <String>
       - <String>
@@ -34,6 +39,8 @@ HOW DOES IT WORK ?
 Note that the tiers are read and listed following the order in config.
 
 `minimum` and `maximum` are values to reach and stay in the specific tier.
+
+`score` Is useful on hit/kill karma calculations, if you want a static amount depending of what tier is the attacker and the victim.
 
 Everytime the player get his karma changed, the plugin will check if the new karma amount will stay in his tier or change to another one.
 When the player changes karma, some commands can be thrown depending or not of how he managed to reach the tier:
