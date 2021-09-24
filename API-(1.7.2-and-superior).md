@@ -76,14 +76,15 @@ For every cancelleable events, the following methods can be used:
     `getValue()` - Returns the new karma of the player  
     `setValue(double)` - Changes the new karma of the player  
     `isOverTimeReset()`- Returns if the OverTime of the player must reset  
-    `setOverTimeReset(boolean)` Reset the player overtime or not
+    `setOverTimeReset(boolean)` Reset the player overtime or not  
     `getCause()` - Returns an Object of what triggered the event (only works for fights at the moment)
 
 **PlayerKarmaHasChangedEvent**  
   * This event happens after the karma amount of a player has been changed  
   * Methods  
     `getValue()` - Returns the new karma of the player  
-    `isOverTimeReset()`- Returns if the OverTime of the player must reset
+    `isOverTimeReset()` - Returns if the OverTime of the player must reset  
+    `getCause()` - Returns the instance of `PlayerKarmaChangeEvent` that triggered this event
 
 **PlayerKarmaTierChangeEvent**  
   * This event happens if the new karma of a player reaches another tier.  
