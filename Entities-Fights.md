@@ -10,4 +10,11 @@ entities:
   etc...
 ```
 
-In order to add a new entity in the list, you must write the entity name like this : `"Zombie"` or `"ZombieVillager"`, `"SkelettonHorse"`, etc..
+In order to add a new entity in the list, you must write the entity name like this : `Zombie:` or `Zombie Villager:`, `Skeletton Horse:`, etc..:
+You can use the names from [https://minecraft.fandom.com/wiki/Mob#List_of_mobs](this website) or you can use custom names, as long the mobs use this name, example:
+
+```yaml
+entities:
+  Zombie: #Any Zombie mob or mob named as "Zombie"
+  Trevor: #Any mob renamed "Trevor"
+  Iron Golem: #Affect any iron Golem or mob renamed
