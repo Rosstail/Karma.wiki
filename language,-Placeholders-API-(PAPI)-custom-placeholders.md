@@ -1,4 +1,12 @@
-Karma provides some custom placeholders (linked to players) to PAPI plugin, to be used on every other plugin. The only thing to do is to install PAPI on your server.
+### Colours
+
+You can use both types of colours in the plugin, Minecraft color codes and Hex colours:
+* [Minecraft Color codes](https://www.digminecraft.com/lists/color_list_pc.php) Put the code before (or inside) the text you want
+* Hex colors: put `#RRGGBB` before or inside the text that you want. [Help for HEX colors](https://marketing.istockphoto.com/blog/hex-colors-guide/)
+
+Karma provides some custom placeholders that you can use both in karma itself or on any other plugin if you have PlaceHolderAPI on the server.
+
+DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
 
 * `%karma_player_karma%` : Replaced by the player amount of karma
 * `%karma_player_tier%` : Replaced by the tier identifier of the player
