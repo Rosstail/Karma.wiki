@@ -5,6 +5,7 @@ While karma is just a numerical value, it is mostly used for the Tier system. Yo
 tiers:
   tier-1: #identifier
     display: <String>
+    short-display: <String>
     minimum: <double>
     maximum: <double>
     score:
@@ -62,8 +63,10 @@ JOIN COMMANDS PLACEHOLDERS
 * `%karma_player_previous_karma%` : will be replaced by the previous player karma
 * `%karma_player_tier%` : Display the player tier identifier.
 * `%karma_player_tier_display%` : Display the player tier display.
+* `%karma_player_tier_short_display%` : Display the player tier display.
 * `%karma_player_previous_tier%` : Display the player previous tier identifier.
 * `%karma_player_previous_tier_display%` : Display the previous player tier display.
+* `%karma_player_previous_tier_short_display%` : Display the player tier display.
 * `%karma_player_diff_karma%` : Display the difference between the actual and the previous karma amount
 
 KILLED COMMANDS PLACEHOLDERS
