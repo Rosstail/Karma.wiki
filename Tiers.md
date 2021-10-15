@@ -3,35 +3,38 @@ While karma is just a numerical value, it is mostly used for the Tier system. Yo
 ```yaml
 #config.yml
 tiers:
-  tier-1: #identifier
-    display: <String>
-    short-display: <String>
-    minimum: <double>
-    maximum: <double>
-    score:
-      tier-1: <double>
-      other-tier: <double>
-      none: <double> #If the victim does not have a tier
-      etc...
-    join-commands:
-      - <String>
-      - <String>
-      etc...
-    join-on-up-commands: #useless if it is the tier with the lower karma amounts
-      - <String>
-      etc...
-    join-on-down-commands: #useless if it is the tier with the higher karma amounts
-      - <String>
-      etc...
-    killed-commands:
-      commands:
+  no-tier-display: <String>
+  no-tier-short-display: <String>
+  list:
+    tier-1: #identifier
+      display: <String>
+      short-display: <String>
+      minimum: <double>
+      maximum: <double>
+      score:
+        tier-1: <double>
+        other-tier: <double>
+        none: <double> #If the victim does not have a tier
+        etc...
+      join-commands:
         - <String>
-      other-tier-1: #replace with another tier identifier
         - <String>
-      other-tier-2: #replace with another tier identifier, etc
+        etc...
+      join-on-up-commands: #useless if it is the tier with the lower karma amounts
         - <String>
-      etc...
-  etc...
+        etc...
+      join-on-down-commands: #useless if it is the tier with the higher karma amounts
+        - <String>
+        etc...
+      killed-commands:
+        commands:
+          - <String>
+        other-tier-1: #replace with another tier identifier
+          - <String>
+        other-tier-2: #replace with another tier identifier, etc
+          - <String>
+        etc...
+    etc...
 ```
 
 ***
