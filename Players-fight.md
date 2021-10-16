@@ -24,7 +24,7 @@ pvp:
 `hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
 You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be replaced by the value specified in `tiers.list.[attacker tier].score.[victim tier]` In the config.yml
 
-`crime-time` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.
-`crime-time.delay` The amount of time in seconds an aggressor is marked. This will refresh if he keep attacking (and even defending) during this period
-`crime-time.active-on-up/still/down` will active / refresh the delay if the player win, keep or lose karma respectfully
-`crime-time.refresh` If true, the crime-time will refresh if an agressor keeps hitting/killing players
+`crime-time` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.  
+`crime-time.delay` The amount of time in seconds an aggressor is marked. This will refresh if he keep attacking (and even defending) during this period  
+`crime-time.active-on-up/still/down` will active / refresh the delay if the player win, keep or lose karma respectfully  
+`crime-time.refresh` If true, the crime-time will refresh if an agressor keeps hitting/killing players  
