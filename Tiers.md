@@ -61,21 +61,10 @@ JOIN COMMANDS PLACEHOLDERS
 > Used on join-commands, join-on-up-commands, join-on-down-commands
 > Commands are sent by the console.
 
-* `%player% (At the beginning of line): The command will be sent by the player instead of the console. Else, it will be replaced by the player name
-* `%karma_player_karma%` : will be replaced by the player karma
-* `%karma_player_previous_karma%` : will be replaced by the previous player karma
-* `%karma_player_tier%` : Display the player tier identifier.
-* `%karma_player_tier_display%` : Display the player tier display.
-* `%karma_player_tier_short_display%` : Display the player tier display.
-* `%karma_player_previous_tier%` : Display the player previous tier identifier.
-* `%karma_player_previous_tier_display%` : Display the previous player tier display.
-* `%karma_player_previous_tier_short_display%` : Display the player tier display.
-* `%karma_player_diff_karma%` : Display the difference between the actual and the previous karma amount
+You can use all the placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders)
 
 KILLED COMMANDS PLACEHOLDERS
 
 > Used on killed-commands (commands or tier by tier commands)
-> You can use every placeholders on JOIN COMMANDS PLACEHOLDERS list, but you must replace "player" by "attacker" or "victim", examples:
+> You can use every placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders), but you must replace "player" by "attacker" or "victim", examples:
 > `%karma_player_karma%` -> `%karma_victim_karma%`, `%karma_attacker_karma%`.
-
-* `%message%` : Placed at the beginning of the line, it will send a message to the victim. You can use this right behind an %attacker% or a %victim% to send the message to this player.
