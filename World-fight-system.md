@@ -2,12 +2,16 @@ The world fight system is a feature to enable or disable fights features in spec
 
 ```yaml
 #config.yml
-world-fight-system:
-  enable: <boolean> # if disabled, it will use every worlds of the server. if enabled, it will filter with the worlds list below
-  black-list: <boolean> #Enable this feature to write in the world list only the worlds where fight system will NOT be used
-  worlds: #Write the world name on each lines
+worlds:
+  enable: <boolean>
+  black-list: <boolean>
+  worlds:
     - <String>
     - <String>
     - <String>
     - etc...
 ```
+
+`worlds.enable` : If true, only the worlds listed in `worlds.worlds` will be used by the plugin for fights
+`worlds.blacklist` : if true, reverse the selection: the worlds listed in `worlds.worlds` will NOT be used. `worlds.enable` must be set on `TRUE`.
+`worlds.worlds` : Add the name of the world into the selection
