@@ -1,3 +1,56 @@
+### Select lang file
+
+```yaml
+#config.yml
+general:
+  lang: <String>
+```
+
+Edit `general.lang` with the language you want: if your file in lang/ is named `en_EN.yml`, put `en_EN` inside.
+
+### Create or edit a lang file
+
+You can add any language file inside the lang folder if Karma does not generate it by default. (You can even suggest me your lang file on Isues, pull request or discord)  
+
+Heres the structure of a lang file:
+
+```yaml
+by-player-only: <string>
+creating-playerdata-folder: <string>
+creating-player: <string>
+disconnected: <string>
+check-own-karma: <string>
+check-other-karma: <string>
+set-karma: <string>
+add-karma: <string>
+remove-karma: <string>
+reset-karma: <string>
+tier-change: <string>
+calculation: <string>
+reload: <string>
+permission-denied: <string>
+wrong-value: <string>
+too-few-arguments: <string>
+help:
+    - <string>
+    - <string>
+    - <string>...
+pvp:
+    hit-karma-increase: <string>
+    hit-karma-unchanged: <string>
+    hit-karma-decrease: <string>
+    kill-karma-increase: <string>
+    kill-karma-unchanged: <string>
+    kill-karma-decrease: <string>
+wanted:
+    enter: <string>
+    refresh: <string>
+    exit: <string>
+    status:
+        innocent: <string>
+        wanted: <string>
+```
+
 ### Colours
 
 You can use both types of colours in the plugin, Minecraft color codes and Hex colours:
