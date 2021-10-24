@@ -21,4 +21,6 @@ DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
 * `%karma_player_previous_tier_display%` : Replaced by the previous tier display of the player
 * `%karma_player_previous_tier_short_display%` : Replaced by the previous shortened tier display of the player
 * `%karma_player_diff%` : Difference between actual player karma and his previous karma value
-* `%karma_player_last_attack%` : Formatted like in the config.yml, display the last time the player attacked someone else. If the player never attacked someone, it will be displayed N/A
+* `%karma_player_wanted_status%` : Show the status of the player, wanted or innocent (defined in the lang file)
+* `%karma_player_wanted_time%` : Shows the timestamp of the wanted time end for the player
+* `%karma_player_wanted_time_display%` : Formatted like in the config.yml, display the player end wanted time. If the player never attacked someone, it will be displayed N/A
