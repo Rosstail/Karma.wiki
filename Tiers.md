@@ -63,6 +63,7 @@ JOIN COMMANDS PLACEHOLDERS
 
 You can use all the placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders)
 
+
 KILLED COMMANDS PLACEHOLDERS
 
 > Used on killed-commands (commands or tier by tier commands)
