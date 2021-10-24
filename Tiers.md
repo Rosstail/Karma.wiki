@@ -66,6 +66,6 @@ You can use all the placeholders [here](https://github.com/Rosstail/Karma/wiki/L
 
 KILLED COMMANDS PLACEHOLDERS
 
-> Used on killed-commands (commands or tier by tier commands)
-> You can use every placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders), but you must replace "player" by "attacker" or "victim", examples:
+> Used on killed-commands (commands or tier by tier commands)  
+> You can use every placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders), but you must replace "player" by "attacker" or "victim", examples:  
 > `%karma_player_karma%` -> `%karma_victim_karma%`, `%karma_attacker_karma%`.
