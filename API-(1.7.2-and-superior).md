@@ -37,8 +37,10 @@ Get the players info (karma, tier, etc)
 * `updateData()` - Update player data on database or local files
 * `checkTier()` - Check if player must changed tier depending of his karma
 * `setUpdateDataTimer(int)` - Create a new timer to update players data on database/local files
-* `getLastAttack()` - Returns the player last aggression time
-* `setLastAttack()` - Sets the player last aggression to now
+* `getWantedTime()` - Returns the player last aggression time
+* `setWantedTime()` - Sets the player last aggression to now
+* `isWanted()` - Returns if the player is wanted or not
+* `setWanted(bool)` - Sets the player in wanted state or not
 
 ...
 
@@ -113,3 +115,12 @@ For every cancelleable events, the following methods can be used:
 
 **PlayerOverTimeHasTriggeredEvent**  
   * This event triggers once the Player overtime countdown has been triggered
+
+**PlayerWantedPeriodStartEvent** (Cancellable)
+  * This event triggers when the player enter the Wanted status
+
+**PlayerWantedPeriodRefreshEvent** (Cancellable)
+  * This event triggers when the player enter the Wanted status while being already in Wanted Status. It can also occures if the player connect to the server while his Wanted Time stills active
+
+**PlayerWantedPeriodEndEvent** (Cancellable)
+  * This event triggers when the player exits Wanted status
