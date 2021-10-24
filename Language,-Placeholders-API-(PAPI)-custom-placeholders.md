@@ -6,7 +6,7 @@ You can use both types of colours in the plugin, Minecraft color codes and Hex c
 
 Karma provides some custom placeholders that you can use both in karma itself or on any other plugin if you have PlaceHolderAPI on the server.
 
-###PLACEHOLDERS
+### PLACEHOLDERS
 
 DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
 
@@ -27,9 +27,7 @@ DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
 * `%karma_player_wanted_time%` : Shows the timestamp of the wanted time end for the player
 * `%karma_player_wanted_time_display%` : Formatted like in the config.yml, display the player end wanted time. If the player never attacked someone, it will be displayed N/A
 
-
-
-###LOCAL PLACEHOLDERS
+### LOCAL PLACEHOLDERS
 * `%timestamp%` : The actual timestamp of the server
 * `%player%` : Shows the player name. If you place it before a command line, the command will launch the command. You may use it with a message placeholder that you can read below
 * `%msg%` : At the beginning of a command and following %player%, sends the message to the player in chat
