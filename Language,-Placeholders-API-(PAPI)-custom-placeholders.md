@@ -66,7 +66,7 @@ DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
 * `%karma_player_karma%` : Replaced by the player amount of karma
 * `%karma_player_tier%` : Replaced by the tier identifier of the player
 * `%karma_player_tier_display%` : Replaced by the tier display of the player
-* `%karma_player_tier_short-display%` : Replaced by the shortened tier display of the player
+* `%karma_player_tier_short_display%` : Replaced by the shortened tier display of the player
 * `%karma_player_tier_minimum%` : Replaced by the minimum amount of karma to join this tier
 * `%karma_player_tier_maximum%` : Replaced by the maximum amount of karma to join this tier
 * `%karma_player_previous_karma%` : Replaced by the previous player amount of karma
