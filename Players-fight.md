@@ -3,19 +3,27 @@ This section is made to handle karma changes and other comportments when players
 ```yaml
 #config.yml
 pvp:
-  hit-reward-expression: <string>
-  kill-reward-expression: <string>
+  hit-reward-expression: <String>
+  kill-reward-expression: <String>
   messages-delay:
     hit: <int>
     kill: <int>
   wanted:
     enable: <boolean>
-    duration: <string>
-    max-duration: <string>
-    on-karma-gain: <boolean>
-    on-karma-unchanged: <boolean>
-    on-karma-loss: <boolean>
-    refresh: <boolean>
+    duration: <long>
+    max-duration: <long>
+    conditions:
+      on-karma-gain: <boolean>
+      on-karma-unchanged: <boolean>
+      on-karma-loss: <boolean>
+      refresh: <boolean>
+    cancel-karma-change:
+      wanted:
+        on-karma-gain: <boolean>
+        on-karma-loss: <boolean>
+      innocent:
+        on-karma-gain: <boolean>
+        on-karma-loss: <boolean>
 ```
 
 `hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
@@ -26,5 +34,6 @@ You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be r
 * `wanted` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.  
 * `wanted.duration` The time a player will stay in Wanted state in milliseconds. If you use %karma_player_wanted_time%, it'll use the higher value between actual timestamp and the player wanted-time.
 * `wanted.max-duration` The maximum time of wanted a player can cumulate. be careful if you use player wanted time here, else the amount can be unreachable.
-* `wanted.on-karma-gain/unchanged/loss` will active or refresh the delay depending of the karma changes of player in a pvp fight
-* `wanted.refresh` If true, the wanted time will refresh if the player keep fighting players.  
+* `wanted.conditions.on-karma-gain/unchanged/loss` will active or refresh the delay depending of the karma changes of player in a pvp fight
+* `wanted.conditions.refresh` If true, the wanted time will refresh if the player keep fighting players.
+* `wanted.cancel-karma-change` Cancels or not the karma changes from an attacker who attacks another if the karma increase or decrease.
