@@ -31,4 +31,6 @@ These commands edit the player's karma. The boolean value at the end (true/false
 
 * /karma calculate [expression]   : karma.calculate (OP) : Calculate an expression and send back the result.
 
+
+                                : karma.immune (None)  : Immune the player to karma changes from fights
                                 : karma.* (OP)         : Grants all permissions
