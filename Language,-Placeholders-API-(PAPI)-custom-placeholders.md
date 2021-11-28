@@ -15,40 +15,53 @@ You can add any language file inside the lang folder if Karma does not generate 
 Heres the structure of a lang file:
 
 ```yaml
-by-player-only: <string>
-creating-playerdata-folder: <string>
-creating-player: <string>
-disconnected: <string>
-check-own-karma: <string>
-check-other-karma: <string>
-set-karma: <string>
-add-karma: <string>
-remove-karma: <string>
-reset-karma: <string>
-tier-change: <string>
-calculation: <string>
-reload: <string>
-permission-denied: <string>
-wrong-value: <string>
-too-few-arguments: <string>
+by-player-only: <String>
+creating-playerdata-folder: <String>
+creating-player: <String>
+disconnected: <String>
+check:
+    own: <String>
+    other: <String>
+edit:
+    set-karma: <String>
+    add-karma: <String>
+    remove-karma: <String>
+    reset-karma: <String>
+tier-change: <String>
+self-defending-off: <String>
+self-defending-on: <String>
+calculation: <String>
+reload: <String>
+permission-denied: <String>
+wrong-value: <String>
+too-few-arguments: <String>
+saved-data: <String>
 help:
-    - <string>
-    - <string>
-    - <string>...
+    - <String>
+    - <String>
+    - <String>...
 pvp:
-    hit-karma-increase: <string>
-    hit-karma-unchanged: <string>
-    hit-karma-decrease: <string>
-    kill-karma-increase: <string>
-    kill-karma-unchanged: <string>
-    kill-karma-decrease: <string>
+    hit-karma-increase: <String>
+    hit-karma-unchanged: <String>
+    hit-karma-decrease: <String>
+    kill-karma-increase: <String>
+    kill-karma-unchanged: <String>
+    kill-karma-decrease: <String>
 wanted:
-    enter: <string>
-    refresh: <string>
-    exit: <string>
+    enter: <String>
+    update: <String>
+    exit: <String>
     status:
-        innocent: <string>
-        wanted: <string>
+        innocent: <String>
+        wanted: <String>
+    check:
+        own: <String>
+        other: <String>
+    edit:
+        set-wanted: <String>
+        add-wanted: <String>
+        remove-wanted: <String>
+        reset-wanted: <String>
 ```
 
 ### Colours
