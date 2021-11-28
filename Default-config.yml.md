@@ -1,3 +1,4 @@
+```yaml
 mysql:
   active: false
   host: "localhost"
@@ -228,3 +229,4 @@ entities:
     hit-karma-reward: 3
     hit-message: "HIT !"
     kill-karma-reward: 8
+```
