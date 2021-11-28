@@ -116,11 +116,17 @@ For every cancelleable events, the following methods can be used:
 **PlayerOverTimeHasTriggeredEvent**  
   * This event triggers once the Player overtime countdown has been triggered
 
-**PlayerWantedPeriodStartEvent** (Cancellable)
+**PlayerWantedChangeEvent** (Cancellable)
+  * This event happens when the player see is wanted time change.
+
+**PlayerWantedHasChangedEvent**
+  * This event happens when the player's wanted time has been changed.
+
+**PlayerWantedPeriodStartEvent** 
   * This event triggers when the player enter the Wanted status
 
-**PlayerWantedPeriodRefreshEvent** (Cancellable)
-  * This event triggers when the player enter the Wanted status while being already in Wanted Status. It can also occures if the player connect to the server while his Wanted Time stills active
+**PlayerWantedPeriodRefreshEvent** 
+  * This event triggers when the player re-enter the Wanted status while being already in Wanted Status. It can also occures if the player connect to the server while his Wanted Time stills active
 
-**PlayerWantedPeriodEndEvent** (Cancellable)
+**PlayerWantedPeriodEndEvent**
   * This event triggers when the player exits Wanted status
