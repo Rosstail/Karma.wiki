@@ -8,7 +8,7 @@
 
 /karma wanted check             : karma.wanted.own (default)  : Shows the player his wanted status and tier. Player only.
 
-/karma wanted check [player]    : karma.wanetd.other (OP)     : Shows the wanted status of the targetted player and his tier to the sender.
+/karma wanted check [player]    : karma.wanted.other (OP)     : Shows the wanted status of the targetted player and his tier to the sender.
 
 KARMA EDIT COMMANDS
 These commands edit the player's karma. The boolean value at the end (true/false, TRUE by default) determines if the player overtime countdown must be reset.
