@@ -1,4 +1,4 @@
-== CHECK COMMANDS
+## CHECK COMMANDS
 
 /karma                          : karma (default)      : Displays help
 
@@ -16,7 +16,7 @@
 
 ***
 
-== EDITION COMMANDS
+## EDITION COMMANDS
 
 
 These commands edit the player's karma. The boolean value at the end (true/false, TRUE by default) determines if the player overtime countdown must be reset.
