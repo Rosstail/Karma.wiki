@@ -1,5 +1,7 @@
 ## **HOOK INTO KARMA**
 
+### BE CAREFUL, ACTUALLY YOU HAVE TO DOWNLOAD THE JAR ITSELF, THE REPOSITORY ISN'T AVAILABLE. I'M WORKING ON IT.
+
 You can add Karma as a dependency in Maven projects by adding it as dependency in your dependencies:
 
 POM.xml (maven)
