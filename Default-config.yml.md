@@ -18,6 +18,7 @@ general:
     fade-out: 1
   use-worldguard: false #works only for Worldguard 7+
   datetime-format: "yyyy-MM-dd HH:mm:ss"
+  countdown-format: "{dd} {HH}:{mm}:{ss}" #use dd, d, hh, h, mm, m, ss, s between {} without cap.
 
 karma:
   default:     0
@@ -39,12 +40,12 @@ overtime: #Automatically increase or decrease karma over time
       value: 5
       limit: 0
       commands:
-        - "player %msg-actionbar% #DD0000You lose 5 karma from the overtime"
+        - "player %msg-actionbar% {#DD0000}You lose 5 karma from the overtime"
     increase:
       value: 5
       limit: 0
       commands:
-        - "player %msg-actionbar% #87CC72You won 5 karma from the overtime"
+        - "player %msg-actionbar% {#87CC72}You won 5 karma from the overtime"
 
 tiers:
   none-display: "&f[&8None&f]&r"
@@ -65,7 +66,7 @@ tiers:
         join-commands:
           - "broadcast &f%player% is now the most wanted %karma_player_tier_display% &r."
         join-on-down-commands:
-          - "player %msg-title% #FF0000&lWANTED
+          - "player %msg-title% {#FF0000}&lWANTED
           %msg-subtitle%&cEverybody is now trying to kill you."
         killed-commands:
           sheriff:
@@ -229,4 +230,5 @@ entities:
     hit-karma-reward: 3
     hit-message: "HIT !"
     kill-karma-reward: 8
+
 ```
