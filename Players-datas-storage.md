@@ -18,9 +18,9 @@ By default, the datas are stored in the plugins/Karma/playerdata/ folder. Each p
 #<player_uuid>.yml, example: 39a3ff28-7f53-4801-8670-5b343d357b4f.yml
 karma: 54321.0 #Amount of karma of player
 tier: tier+2 #Tier of player
-wanted_time: 0 #Timestamp, the last time the player attacke someone without reason. If 0, the player only defended himself.
 previous-karma: 12345.0 #The previous karma of player
 previous-tier: tier+1 #previous tier of player
+wanted_time: 0 #Timestamp, the last time the player attacke someone without reason. If 0, the player only defended himself.
 ```
 
 It is advised to use local files only for some tests or when the server is played with a small amount of people : a big amount of files can slow down the whole plugin.
@@ -39,6 +39,7 @@ mysql:
   username: "root" #The name of your username database. On distant database, it's often the same as the database name.
   password: "" #the password of the user in database. If there is none (often on local), leave it empty ("").
 ```
+and for the last_update, it uses the file save datetime.
 
 Tables on sql server
 ```
@@ -47,5 +48,6 @@ Karma (double)
 Tier (varchar 50)
 Previous_Karma (double)
 Previous_Tier (varchar 50)
-Wanted_Time (datetime not null default 1970-01-01 01:00:00)
+Wanted_Time (Bigint unsigned)
+Last_Update (Timestamp not null default current_timestamp)
 ```
