@@ -10,6 +10,7 @@ pvp:
     kill: <int>
   wanted:
     enable: <boolean>
+    countdown-on-disconnect: <boolean>
     duration: <long>
     max-duration: <long>
     conditions:
@@ -31,7 +32,8 @@ You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be r
 
 
 * `pvp.messages-delay.hit/kill` are the delay between messages on pvp fights to avoid spam.
-* `wanted` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.  
+* `wanted` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.
+* `wanted.countdown-on-disconnect` if enabled, a disconnected player will see his wanted time reduced over time. Else, the timer will be the same event after a huge period of disconnexion.
 * `wanted.duration` The time a player will stay in Wanted state in milliseconds. If you use %karma_player_wanted_time%, it'll use the higher value between actual timestamp and the player wanted-time.
 * `wanted.max-duration` The maximum time of wanted a player can cumulate. be careful if you use player wanted time here, else the amount can be unreachable.
 * `wanted.conditions.on-karma-gain/unchanged/loss` will active or refresh the delay depending of the karma changes of player in a pvp fight
