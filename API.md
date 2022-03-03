@@ -2,14 +2,24 @@
 
 ### BE CAREFUL, ACTUALLY YOU HAVE TO DOWNLOAD THE JAR ITSELF, THE REPOSITORY ISN'T AVAILABLE. I'M WORKING ON IT.
 
-You can add Karma as a dependency in Maven projects by adding it as dependency in your dependencies:
+[List of API versions](https://jitpack.io/#Rosstail/Karma)
 
-POM.xml (maven)
+You can add Karma as a dependency in Maven projects by adding both repository and dependency in the POM.xml (You can use it on Gradle too)
+
+```
+<repositories>
+	<repository>
+		<id>jitpack.io</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
+```
+
 ```
 <dependency>
   <groupId>com.github.Rosstail</groupId>
   <artifactId>karma</artifactId>
-  <version>VERSION</version> <!--Minimum 1.7.2-->
+  <version>VERSION</version> <!--Minimum 1.10.3-->
   <scope>provided</scope>
 </dependency>
 ```
@@ -22,48 +32,16 @@ Access :
 
 ## **METHODS**
 
-**PLAYERDATA**
-Get the players info (karma, tier, etc)
-* `STATIC gets(Player)` - Returns the PlayerData instance of the player
-* `STATIC getPlayerList()` - Returns an Map with PlayerData as value from key Player
-* `getKarma()` - Returns the player actual karma
-* `setKarma(int)` - Set the player new karma
-* `getPreviousKarma()` - Returns the player previous karma
-* `setPreviousKarma(int)` - Set the player previous karma
-* `getTier()` - Returns the tier of player
-* `setTier(Tier)` - Set the tier of player
-* `getpreviousTier()` - Returns the previous tier of player
-* `setpreviousTier(Tier)` - Set the previous tier of player
-* `loadPlayerData()` - Replace the datas of player with players data drom database or local files
-* `initPlayerData()` - Create player data on database or local files
-* `updateData()` - Update player data on database or local files
-* `checkTier()` - Check if player must changed tier depending of his karma
-* `setUpdateDataTimer(int)` - Create a new timer to update players data on database/local files
-* `getWantedTime()` - Returns the player last aggression time
-* `setWantedTime()` - Sets the player last aggression to now
-* `isWanted()` - Returns if the player is wanted or not
-* `setWanted(bool)` - Sets the player in wanted state or not
-
-...
-
-**TIERMANAGER**
-Get the tiers list   
-* `STATIC getTierManager()` - Returns the Tier manager
-* `getTiers()` - Returns the Map with Tier as value from String key
-* `getNoTier()` - Returns a fake tier
-
-**TIER**  
-
-Get the infos of a specific tier
-* `getName()` - Returns the tier name/id
-* `getDisplay()` - Returns the tier display name
-* `getMinKarma()` - Returns the minimal karma limit of the tier
-* `getMaxKarma()` - Returns the maximal karma limit of the tier
-* `getJoinCommands()` - Returns a list of commands when a player joins the tier
-* `getJoinOnDownCommands()` - Returns a list of commands when a player joins the tier from a previous one deeper in the tier config list
-* `getJoinOnUpCommands()` - Returns a list of commands when a player joins the tier from a following tier in the config list
-* `getKilledCommands()` - Returns a list of commands when a player in the tier got killed
-***
+You can access the Karma API using the `KarmaAPI` class.
+  * KarmaAPI:
+    * getPlayerData(Player) -> PlayerData: If the player isn't in the server list / connected, it will be created.
+    * getSetPlayerData(Player) -> PlayerData: Same as getPlayerData but the PlayerData will also be added to the PlayerData map. Be careful.
+    * getPlayerDataList() -> Map<Player, PlayerData>: returns the map of active PlayerData on the server.
+    * getTierByName(String) -> Tier: Returns the tier corresponding to the String. If the tier doesn't exist, will return the NoTier.
+    * getTierList() -> Map<String, Tier>: returns all the tiers.
+  
+  * PlayerData: Will be written later.
+  * Tier: Will be written later.
 
 ## **EVENTS**
 
