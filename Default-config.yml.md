@@ -35,6 +35,7 @@ overtime: #Automatically increase or decrease karma over time
   active: false
   first-delay: 60 #first occurrence in seconds after a karma change.
   next-delay: 10 #every occurrence in seconds after the first one
+  countdown-on-disconnect: true #apply overtime of disconnected players upon reconnection
   values:
     decrease:
       value: 5
