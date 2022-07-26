@@ -6,7 +6,7 @@ Default: true
 | ------ | ---------- | ----------- |
 | `/karma` |karma | Displays help |
 | `/karma help` | karma.help | Displays help |
-| `/karma check` | karma.own | Shows the player his karma and tier. Player only. |
+| `/karma check` | karma.self | Shows the player his karma and tier. Player only. |
 | `/karma wanted check` | karma.wanted.own | Shows the player his wanted status and tier. Player only. |
 | `/karma check [player]` | karma.other (OP) | Shows the karma of the targetted player and his tier to the sender. |
 | `/karma wanted check [player]` | karma.wanted.other (OP) | Shows the wanted status of the targetted player and his tier to the sender. |
