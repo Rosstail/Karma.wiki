@@ -19,6 +19,7 @@ general:
   use-worldguard: false #works only for Worldguard 7+
   datetime-format: "yyyy-MM-dd HH:mm:ss"
   countdown-format: "{dd} {HH}:{mm}:{ss}" #use dd, d, hh, h, mm, m, ss, s between {} without cap.
+  debug-mode: false
 
 karma:
   default:     0
@@ -33,9 +34,9 @@ worlds:
 
 overtime: #Automatically increase or decrease karma over time
   active: false
+  countdown-on-disconnect: true #apply overtime of disconnected players upon reconnection
   first-delay: 60 #first occurrence in seconds after a karma change.
   next-delay: 10 #every occurrence in seconds after the first one
-  countdown-on-disconnect: true #apply overtime of disconnected players upon reconnection
   values:
     decrease:
       value: 5
@@ -210,27 +211,35 @@ pvp:
         on-karma-loss: true
 
 entities:
-  #default entities names
-  Cat:
-    hit-karma-reward:    -10
-    hit-message: "&cYou DARE put a hand on your Master ?!!"
-    kill-karma-reward:   -76
-    kill-message: "&4&lWILFRIIIIIIIED !!!"
-  Trader Llama:
-    hit-karma-reward:    -11
-    kill-karma-reward:  -356
-  Wolf:
-    hit-message: "Hunt a wolf doesn't change your karma : &d%karma_attacker_karma%"
-    kill-message: "You successfully hunt the wolf : &5%karma_attacker_karma%"
-  Zombie:
-    hit-karma-reward:      5
-    hit-message: "Aim his head !"
-    kill-karma-reward:    58
-    kill-message: "Burn the corpse."
-  #renamed entities
-  Galsia:
-    hit-karma-reward: 3
-    hit-message: "HIT !"
-    kill-karma-reward: 8
+  messages-delay:
+    hit: 5
+    kill: 10
+  list:
+    #default entities names
+    Ender Dragon:
+      kill-karma-reward: 10000
+      kill-commands:
+        - "bc %player% &aKILLED THE ENDERDRAGON, GG !!!"
+    Cat:
+      hit-karma-reward:    -10
+      hit-message: "&cYou DARE put a hand on your Master ?!!"
+      kill-karma-reward:   -76
+      kill-message: "&4&lWILFRIIIIIIIED !!!"
+    Trader Llama:
+      hit-karma-reward:    -11
+      kill-karma-reward:  -356
+    Wolf:
+      hit-message: "Hunt a wolf doesn't change your karma : &d%karma_attacker_karma%"
+      kill-message: "You successfully hunt the wolf : &5%karma_attacker_karma%"
+    Zombie:
+      hit-karma-reward:      5
+      hit-message: "Aim his head !"
+      kill-karma-reward:    58
+      kill-message: "Burn the corpse."
+    #renamed entities
+    Galsia:
+      hit-karma-reward: 3
+      hit-message: "HIT !"
+      kill-karma-reward: 8
 
 ```
