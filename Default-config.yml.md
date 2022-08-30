@@ -219,7 +219,7 @@ entities:
     Ender Dragon:
       kill-karma-reward: 10000
       kill-commands:
-        - "bc %player% &aKILLED THE ENDERDRAGON, GG !!!"
+        - "bc %attacker% &aKILLED THE ENDERDRAGON, GG !!!"
     Cat:
       hit-karma-reward:    -10
       hit-message: "&cYou DARE put a hand on your Master ?!!"
