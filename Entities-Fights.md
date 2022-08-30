@@ -20,6 +20,7 @@ entities:
     etc...
 ```
 
+***
 
 HIT / KILL COMMANDS PLACEHOLDERS
 
@@ -27,6 +28,7 @@ HIT / KILL COMMANDS PLACEHOLDERS
 > You can use every placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders), but you must replace "player" by "attacker", examples:  
 > `%karma_player_karma%` -> `%karma_attacker_karma%`.
 
+***
 
 CUSTOM ENTITIES NAME
 
