@@ -15,6 +15,13 @@ You can use the names from [This website](https://minecraft.fandom.com/wiki/Mob#
 
 ```yaml
 entities:
-  Zombie: #Any Zombie mob or mob named as "Zombie"
-  Trevor: #Any mob renamed "Trevor"
-  Iron Golem: #Affect any iron Golem or mob renamed
+  messages-delay:
+    hit: <int>
+    kill: <int>
+  list:
+    Zombie: #Any Zombie mob or mob named as "Zombie"
+    Trevor: #Any mob renamed "Trevor"
+    Iron Golem: #Affect any iron Golem or mob renamed
+```
+
+The delays between message is shared between hit and kill messages.
