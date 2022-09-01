@@ -28,7 +28,7 @@ Default: OP
 | /karma reset [player] (boolean) | karma.reset | Set the karma of targeted player to the default karma value. |
 | /karma wanted set [player] [expression] | karma.wanted.set | Set the wanted time of targeted player to the value. |
 | /karma wanted add [player] [expression] | karma.wanted.add | Add the value to the wanted time to the targeted player. |
-| /karma wanted remove [player] [expression]` | karma.wanted.remove | Remove the value of the wanted time from the targeted player. |
+| /karma wanted remove [player] [expression] | karma.wanted.remove | Remove the value of the wanted time from the targeted player. |
 | /karma wanted reset [player] | karma.wanted.reset | Set the karma of targeted player to the 01-01-1970 at 00:00. |
 | /karma reload | karma.reload | Reload the karma configuration files |
 
