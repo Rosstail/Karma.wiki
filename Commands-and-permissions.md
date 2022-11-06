@@ -33,8 +33,8 @@ Default: true
 ## SHOP COMMANDS
 Default: true
 
-| permission | Description |
-| ---------- | ----------- |
+| permission | permission | Description |
+| ---------- | ----------- | ----------- |
 | /karma shop (shop]) | karma.command.shop | Try to buy a service from karma shop |
 | /karma shop [shop] [player] | karma.command.shop (OP) | Buy a service from karma shop to a player |
 
