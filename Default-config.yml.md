@@ -242,7 +242,7 @@ entities:
       hit-message: "HIT !"
       kill-karma-reward: 8
 
-shops: #Uses Vault only
+shops:
   list:
     first:
       display: "&aFirst"
