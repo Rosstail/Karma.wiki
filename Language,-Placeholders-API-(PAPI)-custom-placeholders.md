@@ -36,6 +36,12 @@ permission-denied: <String>
 wrong-value: <String>
 too-few-arguments: <String>
 saved-data: <String>
+shop:
+    list:
+        header: <String>
+        line: <String>
+    success: <String>
+    failure: <String>
 help:
     - <String>
     - <String>
