@@ -245,6 +245,7 @@ entities:
 shops: #Uses Vault only
   list:
     first:
+      display: "&aFirst"
       price: 1000.0
       cost-reset-overtime: false
       min-karma: 0
@@ -252,6 +253,7 @@ shops: #Uses Vault only
       commands:
         - "bc %player% bought the first item from karma shop !"
     second:
+      display: "&9First"
       price: -500.0
       cost-reset-overtime: false
       max-karma: 0
