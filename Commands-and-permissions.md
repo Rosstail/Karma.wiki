@@ -49,5 +49,5 @@ Default: false
 | /karma calculate [expression] | karma.command.calculate (OP) | Calculate an expression and send back the result. |
 | /karma reload | karma.command.reload (OP)| Reload the karma configuration files |
 | ---------- | karma.immune | Immune the player to karma changes from fights |
-| ---------- | karma.command.* | Grants all commands permissions (OP) |
+| ---------- | karma.command.* (OP) | Grants all commands permissions (OP) |
 | ---------- | karma.* | Grants all permissions |
