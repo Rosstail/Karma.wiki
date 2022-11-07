@@ -66,7 +66,7 @@ tiers:
         sheriff: -150
       commands:
         join-commands:
-          - "broadcast &f%player% is now the most wanted %karma_player_tier_display% &r."
+          - "broadcast &f%attacker% is now the most wanted %karma_player_tier_display% &r."
         join-on-down-commands:
           - "player %msg-title% {#FF0000}&lWANTED
           %msg-subtitle%&cEverybody is now trying to kill you."
@@ -219,7 +219,7 @@ entities:
     Ender Dragon:
       kill-karma-reward: 10000
       kill-commands:
-        - "bc %attacker% &aKILLED THE ENDERDRAGON, GG !!!"
+        - "bc %player% &aKILLED THE ENDERDRAGON, GG !!!"
     Cat:
       hit-karma-reward:    -10
       hit-message: "&cYou DARE put a hand on your Master ?!!"
@@ -246,18 +246,20 @@ shops:
   list:
     first:
       display: "&aFirst"
+      description: "&fFirst Shop. Usable by player"
       price: 1000.0
       cost-reset-overtime: false
-      min-karma: 0
+      min-karma: 1000
       sender: PLAYER #PLAYER / OTHER
       commands:
         - "bc %player% bought the first item from karma shop !"
     second:
       display: "&9First"
+      description: "&fSecond Shop. Not usable by player"
       price: -500.0
       cost-reset-overtime: false
-      max-karma: 0
-      sender: OTHER #PLAYER / OTHER
+      max-karma: -500
+      sender: CONSOLE #PLAYER / OTHER
       commands:
         - "bc %player% bought the second item from karma shop !"
 ```
