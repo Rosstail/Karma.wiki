@@ -28,8 +28,6 @@ edit:
     remove-karma: <String>
     reset-karma: <String>
 tier-change: <String>
-self-defending-off: <String>
-self-defending-on: <String>
 calculation: <String>
 reload: <String>
 permission-denied: <String>
@@ -42,10 +40,31 @@ shop:
         line: <String>
     success: <String>
     failure: <String>
+    not-exist: <String>
 help:
-    - <String>
-    - <String>
-    - <String>...
+    header: <String>
+    list:
+        calculate: <String>
+        check: <String>
+        edit:
+            default: <String>
+            set: <String>
+            add: <String>
+            remove: <String>
+            reset: <String>
+        wanted:
+            default: <String>
+            check: <String>
+            edit:
+                default: <String>
+                set: <String>
+                add: <String>
+                remove: <String>
+                reset: <String>
+        reload: <String>
+        save: <String>
+        shop: <String>
+
 pvp:
     hit-karma-increase: <String>
     hit-karma-unchanged: <String>
@@ -55,11 +74,14 @@ pvp:
     kill-karma-decrease: <String>
 wanted:
     enter: <String>
-    update: <String>
+    refresh: <String>
+    connect-refresh: <String>
     exit: <String>
     status:
         innocent: <String>
         wanted: <String>
+        innocent-short: <String>
+        wanted-short: <String>
     check:
         own: <String>
         other: <String>
