@@ -55,6 +55,9 @@ When the player changes karma, some commands can be thrown depending or not of h
 * > `commands` : launch commands when the victim is killed by a player.
 * > `tier-identifier` : launch commands if the attacker is in this tier. You can add every tiers you want
 
+PS: If you need to use commands that uses single quotes and double quotes, do not use any quote around the line.
+    Example: `summon creeper -818 100 -223.25 {CustomName:'{"text":"Bob-Omb"}'}` and not `"summon creeper -818 100 -223.25 {CustomName:'{"text":"Bob-Omb"}'}"`
+
 ***
 JOIN COMMANDS PLACEHOLDERS
 
