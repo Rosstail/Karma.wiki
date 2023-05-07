@@ -195,8 +195,8 @@ pvp:
     enable: true
     countdown-on-disconnect: true
     #%karma_player_wanted_time% use the highest amount between the player's wanted time and the actual timestamp.
-    duration: "(%karma_player_wanted_time% 5m" #compatible with: d h m s ms
-    max-duration: "(%now% 8h" #compatible with: d h m s ms
+    duration: "%karma_player_wanted_time% 5m" #compatible with: d h m s ms
+    max-duration: "%now% 8h" #compatible with: d h m s ms
     conditions:
       on-karma-gain: false
       on-karma-unchanged: false
