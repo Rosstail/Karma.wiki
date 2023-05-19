@@ -7,46 +7,32 @@ It can also be used to stabilize the karma to a middle or bring back players kar
 ```yaml
 #config.yml
 overtime:
-  active: <boolean>
-  first-delay: <long> #first occurrence in seconds after a karma change.
-  next-delay: <long> #every occurrences in seconds after the first one
-  countdown-on-disconnect: <boolean> #apply overtime of disconnected players upon reconnection
-  values:
-    decrease:
-      value: <double> #ignored if not > 0
-      limit: <double>
-      commands:
-        - <String>
-        - (etc)
-    increase:
-      value: <double> #ignored if not > 0
-      limit: <double>
-      commands:
-        - <String>
-        - (etc)
+  enable: true
+  loops:
+    loopName: #name it however you want
+      timers:
+        first: <long> # First timer, generally longer or equal to the NEXT.
+        next: <long>  # Timer after first occurence. Generally shorter or equal
+      requirements:
+        karma:
+          minimum: <double> #Ignored if empty
+          maximum: <double> #ignored if empty
+        online: <boolean> #true by default
+        offline: <boolean> #false by default
+      amount: <double> #0 by default. If offline is true, applies for every delays reached
+      commands: <String[]> #ignored if empty. If offline is true, applies only once on reconnection.
 ```
 
 ***
 HOW DOES IT WORKS ?
 
-The karma change over time starts like this for each player:
+You can create as many loop as you want.
 
-1. The first delay is used (`overtime.first-delay`).
-2. Once the first delay is over, performing the karma changes and commands
-3. The next delay (`overtime-next-delay`) is used
-4. Once the next delay is over, performing the karma changes and commands
-5. Back to step 3 indefinitely until disconnection.
-
-This will also send commands compatible with local/PAPI placeholders.
-
-If `countdown-on-disconnect` is TRUE:
-1. The server will calculate the delta time between the last connexion of player and the moment he connects. A counter will begin at 0.
-2. The counter will increment by one for each delay used: only once for first-delay then as much the `(delta - first delay) / second time`.
-3. If superior than 0, the counter will multiply the amount of karma changes by overtime then performs commands ONCE.
-4. the remainder or `(delta - first-delay) % second-delay` will be used to the next delay if superior than 0.
-
-In practice, the step 1 starts on the player connexion and the whole system stops once he disconnect.
-Also, there is different ways to restart the system, no matter at which step it is:
-* Karma of the player changes after he hits someone
-* Karma of player changes after he kills someone
-* Karma of player changes after a command
+You can put timers (in seconds). First timer will be used, then Next timer until a reset happens.
+You can apply requirements such as :
+* The minimum and/or maximum karma of player). (none by default)
+* Player must be connected (true by default)
+* Player must be disconnected (false by default) (It'll apply karma changes depending of the occurence between the last connexion.
+* If both connected and disconnected are true, it will work everytime.
+Put an amount of karma to add / remove (it will stop at minimum karma or maximum karma if set.
+commands compatible with placeholders (on disconnect, will be sent only ONCE)
