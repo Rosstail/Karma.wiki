@@ -11,6 +11,7 @@ tiers:
       short-display: <String>
       minimum: <double>
       maximum: <double>
+      punish-wanted: <double>
       score:
         tier-1: <double>
         other-tier: <double>
@@ -43,6 +44,8 @@ HOW DOES IT WORK ?
 Note that the tiers are read and listed following the order in config.
 
 `minimum` and `maximum` are values to reach and stay in the specific tier.
+
+`punish-wanted` (default false) triggers pvp.wanted.commands.punish if an innocent player in this tier kills a wanted player.
 
 `score` Is useful on hit/kill karma calculations, if you want a static amount depending of what tier is the attacker and the victim.
 
