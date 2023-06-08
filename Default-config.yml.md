@@ -161,7 +161,7 @@ tiers:
       short-display: "&a"
       minimum: 501
       maximum: 1250
-      punish-wanted: false
+      punish-wanted: true
       score:
         criminal: 30
         thug: 8
