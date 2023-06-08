@@ -35,6 +35,9 @@ pvp:
       exit:
         - <String>
         - <String>...
+      punish:
+        - <String>
+        - <String>...
 ```
 
 `hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
@@ -53,4 +56,5 @@ For both `wanted.duration and wanted.max-duration`:
 * `wanted.conditions.on-karma-gain/unchanged/loss` will active or refresh the delay depending of the karma changes of player in a pvp fight
 * `wanted.conditions.refresh` If true, the wanted time will refresh if the player keep fighting players.
 * `wanted.cancel-karma-change` Cancels or not the karma changes from an attacker who attacks another if the karma increase or decrease.
-* `wanted.commands` Throws commands when a player enter, refresh (connect while wanted, keep doing reprehensible actions) or leave Wanted state. Compatible with the players placeholders but not attacker / victim. 
+* `wanted.commands` Throws commands when a player enter, refresh (connect while wanted, keep doing reprehensible actions) or leave Wanted state. These commands use %player% placeholder exept for `wanted.commands.punish`
+* `wanted.commands.punish` commands are triggered if an innocent player with a tier that provides punish kills a wanted player. These commands can use %attacker% and %victim%.
