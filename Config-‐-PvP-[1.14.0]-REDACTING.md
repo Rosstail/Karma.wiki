@@ -2,43 +2,57 @@ This section is made to handle karma changes and other comportments when players
 
 ```yaml
 #config.yml
+
 pvp:
-  hit-reward-expression: <String>
-  kill-reward-expression: <String>
-  messages-delay:
-    hit: <int>
-    kill: <int>
+  # You can make your own expression, any error will lead to a result of 0.
+  hit-attacker-change-expression: <String>
+  kill-attacker-change-expression: <String>
+  hit-victim-change-expression: <String> #does not trigger wanted
+  kill-victim-change-expression: <String> #does not trigger wanted
+  team-system-cancel:
+    scoreboard-team: #Default scoreboard team in minecraft
+      enable: <boolean>
+      same-team: <boolean> #cancel if players in the same scoreboard team
+      other-team: <boolean>
+  messages-delay: #seconds
+    hit: <long>
+    kill: <long>
   wanted:
-    enable: <boolean>
-    countdown-on-disconnect: <boolean>
-    duration: <String>
-    max-duration: <String>
+    hit-duration: <String> #compatible with: [player_wanted_time] d h m s
+    kill-duration: <String> #compatible with: [player_wanted_time] d h m s
     conditions:
-      on-karma-gain: <boolean>
-      on-karma-unchanged: <boolean>
-      on-karma-loss: <boolean>
-      refresh: <boolean>
+      on-karma-gain: false
+      on-karma-unchanged: false
+      on-karma-loss: true
+      refresh: true
     cancel-karma-change:
       wanted:
-        on-karma-gain: <boolean>
-        on-karma-loss: <boolean>
+        on-karma-gain: true
+        on-karma-loss: false
       innocent:
-        on-karma-gain: <boolean>
-        on-karma-loss: <boolean>
-    commands:
-      enter:
-        - <String>
-        - <String>...
-      refresh:
-        - <String>
-        - <String>...
-      exit:
-        - <String>
-        - <String>...
-      punish:
-        - <String>
-        - <String>...
+        on-karma-gain: false
+        on-karma-loss: true
+  commands:
+    kill-commands:
+      command-name:
+        requirements: # any requirement is ignored if empty
+          guarantee: <boolean> # default true. If true, commands are sent before checking time periods and worldguard regions. Else, triggers if time periods and worldguard region check are good.
+          attacker-tier :
+            - "tierName" #first lines with "!tierName" to use all tiers BUT.
+          victim-tier:
+            - "etc"
+          attacker-status: <String> #WANTED / INNOCENT
+          victim-status: <String> #WANTED / INNOCENT
+          attacker-minimum-karma: <float>
+          attacker-maximum-karma: <float>
+        commands:
+          - <String>
+          -  "etc..."
+      etc...:
 ```
+***
+
+# REDACTING BOOKMARK
 
 `hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
 You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be replaced by the value specified in `tiers.list.[attacker tier].score.[victim tier]` In the config.yml
