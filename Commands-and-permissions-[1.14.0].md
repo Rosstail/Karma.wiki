@@ -1,6 +1,4 @@
-# Commands and permissions
-
-## PERMISSIONS
+# PERMISSIONS
 
 | Permission | Description |
 | ---------- | ----------- |
@@ -9,7 +7,7 @@
 | karma.* (false) | Grants all permissions |
 ***
 
-## COMMANDS
+# COMMANDS
 
 ### Basic commands
 
