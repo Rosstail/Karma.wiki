@@ -54,6 +54,16 @@ pvp:
 
 # REDACTING BOOKMARK
 
+## Team systems 
+
+***
+
+## Wanted
+
+***
+## Kill commands
+
+***
 `hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
 You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be replaced by the value specified in `tiers.list.[attacker tier].score.[victim tier]` In the config.yml
 
