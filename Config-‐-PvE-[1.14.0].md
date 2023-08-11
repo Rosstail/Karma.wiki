@@ -41,3 +41,6 @@ The delays are made to avoid spamming a player too much. You can set the amount 
 > Used on `hit-commands` and `killed-commands` (commands or tier by tier commands)  
 > You can use every placeholders [here](https://github.com/Rosstail/Karma/wiki/Language,-Placeholders-API-(PAPI)-custom-placeholders), but you must replace "player" by "attacker", examples:  
 > `[player_karma]` -> `[attacker_karma]`.
+
+## Mythicmobs and other plugins
+There is no compatibilty with these plugins but since the 1.14.0, it is seriously planned to add this possibility.
