@@ -11,7 +11,7 @@
 
 ## COMMANDS
 
-### DEFAULT COMMANDS
+### Basic commands
 
 Default: true
 | Syntax | permission | Description |
@@ -20,17 +20,17 @@ Default: true
 | /karma help | karma.command.help | Displays help |
 ***
 
-### CHECK COMMANDS
+### Check commands
 
 Default: true
 
 | Syntax | permission | Description |
 | ------ | ---------- | ----------- |
-| /karma check | karma.command.check.self | Shows the player his karma and tier. Player only. |
-| /karma check [player] | karma.command.check.other (OP) | Shows the karma of the targetted player and his tier to the sender. |
+| /karma check | karma.command.check.self | Shows the his karma info to sender . Player only. |
+| /karma check [player] | karma.command.check.other (OP) | Shows the karma info of the targetted player to the sender. |
 ***
 
-### SHOP COMMANDS
+### Shop commands
 Default: true
 
 | permission | permission | Description |
@@ -41,7 +41,7 @@ Default: true
 
 ***
 
-### EDIT COMMANDS
+### Edit commands
 
 Default: OP
 
@@ -75,7 +75,7 @@ Description: Commands to edit some things on the plugin. Actually used to edit d
 | /karma edit player wanted reset (-dg) | karma.command.edit.player.wanted| Reset wanted time of player to 0. |
 ***
 
-### SPECIAL COMMANDS AND PERMISSIONS
+### Special commands
 
 Default: false
 
