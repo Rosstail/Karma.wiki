@@ -20,7 +20,7 @@ The data of a player will be saved upon:
 * All players every `storage.save-delay` seconds. (Default 300 secondes/ 5 minutes)
 
 Table structure if you need to update it
-```
+```sql
 CREATE TABLE `karma` (
   `uuid` varchar(40) NOT NULL,
   `karma` float NOT NULL DEFAULT '0',
