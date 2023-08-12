@@ -20,7 +20,7 @@ pvp:
   wanted:
     hit-duration: <String> #compatible with: [player_wanted_time] d h m s
     kill-duration: <String> #compatible with: [player_wanted_time] d h m s
-    conditions:
+    requirements:
       on-karma-gain: false
       on-karma-unchanged: false
       on-karma-loss: true
