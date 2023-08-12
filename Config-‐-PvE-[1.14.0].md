@@ -2,6 +2,7 @@ Fighting mobs can grant or remove karma, triggers commands and send messages to 
 
 ```yaml
 #config.yml
+
 pve:
   messages-delay:
     hit: <int>
