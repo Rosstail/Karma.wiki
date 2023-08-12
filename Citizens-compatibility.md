@@ -1,3 +1,5 @@
+**CURRENTLY, CITIZENS IS NO MORE COMPATIBLE WITH KARMA 1.14.0. THIS FEATURE WILL BE BACK LATER**
+
 Citizens NPCs are not real players, then they can't get or lose kama on fights. Howether, you can set an certain amount of karma on the NPCs in order to reward or punish players killing them.
 
 While NPCs does not have karma as specified below, they will be ignored on fights.
