@@ -52,10 +52,23 @@ pvp:
 ```
 ***
 
-# REDACTING BOOKMARK
+### Change expressions
+
+The karma change expressions will change the karma of the attacker and the victim when hit or killed. The damage for a hit must be at least to 1.0. kill changes and hit changes does not cumulate.
+
+The calculation can use placeholders, parenthesis, mathematical signs etc... but any error will lead to a result of 0.0 karma change. Empty expressions are ignored.
+
+Also, the attacker karma changes can trigger some things inside the `pvp.wanted` feature while victim karma changes will not.
+
+***
 
 ## Team systems 
+# REDACTING BOOKMARK
 
+***
+
+### Messages delay
+The delays are made to avoid spamming a player too much. You can set the amount in seconds. If you don't want to have any message from PvP, do not put message for the mob in the config file AND/OR just set the corresponding lines in commentary in your lang file, at `fight.pvp`
 ***
 
 ## Wanted
