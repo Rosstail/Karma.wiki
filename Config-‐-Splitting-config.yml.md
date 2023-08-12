@@ -3,15 +3,15 @@ If the config.yml file is too big for your preferences, you can split the main p
 ```
 # config.yml
 
-locale: "./subconfigs/locale.yml" #
+locale: "./subconfigs/locale" #
 
 karma: #Stills in config.yml
   default: 0
   minimum: -30000
   maximum:  15000
 
-pvp: "./anotherfolder/fights.yml"
-pve: "./anotherfolder/fights.yml" # same as pvp
+pvp: "./anotherfolder/fights"
+pve: "./anotherfolder/fights" # same as pvp
 ```
 
 Lets check the locale config:
