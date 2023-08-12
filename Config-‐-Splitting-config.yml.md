@@ -1,6 +1,6 @@
 If the config.yml file is too big for your preferences, you can split the main parts in other files. Example:
 
-```
+```yaml
 # config.yml
 
 locale: "./subconfigs/locale" #
@@ -15,7 +15,7 @@ pve: "./anotherfolder/fights" # same as pvp
 ```
 
 Lets check the locale config:
-```
+```yaml
 # plugins/karma/subconfigs/locale.yml
 
 locale:
