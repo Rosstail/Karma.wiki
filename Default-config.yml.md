@@ -197,7 +197,7 @@ pvp:
         on-karma-gain: false
         on-karma-loss: true
   commands:
-    kill-commands:
+    kill:
       #command-name:
       #  requirements: # any requirement is ignored if empty
       #    guarantee: <boolean> # default true. If true, commands are sent before checking time periods and worldguard regions. Else, triggers if time periods and worldguard region check are good.
@@ -396,5 +396,4 @@ shops:
       send-by: CONSOLE #PLAYER / CONSOLE / BOTH
       commands:
         - "bc [player] bought the second item from karma shop !"
-
 ```
