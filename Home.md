@@ -6,7 +6,7 @@ I am always okay with adding new default language files. feel free to propose Pu
 
 **[DISCORD SERVER FOR SUPPORT](https://discord.gg/5g4fWeHAJD)**
 
-**Contents**
+### **Contents**
 * [Commands and permissions](https://github.com/Rosstail/Karma/wiki/Commands-and-permissions)
 * [Language system and placeholders](https://github.com/Rosstail/Karma/wiki/Language-system-and-placeholders)
 * [Karma](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Karma)
