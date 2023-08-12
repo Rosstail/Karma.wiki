@@ -15,81 +15,138 @@ You can add any language file inside the lang folder if Karma does not generate 
 Heres the structure of a lang file:
 
 ```yaml
-by-player-only: <String>
-creating-playerdata-folder: <String>
-creating-player: <String>
-disconnected: <String>
-check:
-    own: <String>
-    other: <String>
-edit:
-    set-karma: <String>
-    add-karma: <String>
-    remove-karma: <String>
-    reset-karma: <String>
-tier-change: <String>
-calculation: <String>
-reload: <String>
-permission-denied: <String>
-wrong-value: <String>
-too-few-arguments: <String>
-saved-data: <String>
-shop:
-    list:
-        header: <String>
-        line: <String>
-    success: <String>
-    failure: <String>
-    not-exist: <String>
-help:
-    header: <String>
-    list:
-        calculate: <String>
-        check: <String>
-        edit:
-            default: <String>
-            set: <String>
-            add: <String>
-            remove: <String>
-            reset: <String>
-        wanted:
-            default: <String>
-            check: <String>
-            edit:
-                default: <String>
-                set: <String>
-                add: <String>
-                remove: <String>
-                reset: <String>
-        reload: <String>
-        save: <String>
-        shop: <String>
+prefix: "&f[&aKarma&f]&r "
 
-pvp:
-    hit-karma-increase: <String>
-    hit-karma-unchanged: <String>
-    hit-karma-decrease: <String>
-    kill-karma-increase: <String>
-    kill-karma-unchanged: <String>
-    kill-karma-decrease: <String>
+format:
+  datetime:
+  datetime-never:
+  countdown:  #use dd, d, hh, h, mm, m, ss, s between brackets {}
+
+commands:
+  by-player-only:
+  permission-denied:
+  insert-player-name:
+  wrong-command:
+  wrong-value:
+  player-does-not-exist:
+  player-no-data:
+  help:
+    header:
+    line:
+  check:
+    desc:
+    self:
+      desc:
+      result:
+    other:
+      desc:
+      result:
+  edit:
+    desc:
+    player:
+      desc: <String>
+      disconnected-player: <String>
+      player-no-data: <String>
+      out-of-bounds: <String>
+      karma:
+        desc: <String>
+        set:
+          desc: <String>
+          result: <String>
+        add:
+          desc: <String>
+          result: <String>
+        remove:
+          desc: <String>
+          result: <String>
+        reset:
+          desc: <String>
+          result: <String>
+      tier:
+        desc: <String>
+        set:
+          desc: <String>
+          result: <String>
+      wanted:
+        desc: <String>
+        set:
+          desc: <String>
+          result: <String>
+        add:
+          desc: <String>
+          result: <String>
+        remove:
+          desc: <String>
+          result: <String>
+        reset:
+          desc: <String>
+          result: <String>
+  shop:
+    header: <String>
+    line: <String>
+    not-exist: <String>
+    buy:
+      desc: <String>
+      success: <String>
+      failure: <String>
+  reload:
+    desc: <String>
+    result: <String>
+  save:
+    desc: <String>
+    result: <String>
+  eval:
+    desc: <String>
+    result: <String>
+
+storage:
+  type: <String>
+
+player:
+  online: <String>
+  offline: <String>
+
+karma:
+  on-change: <String>
+
+tier:
+  on-change: <String>
+  none:
+    display: <String>
+    short-display: <String>
+
+fight: #ALL OPTIONAL HERE
+  pvp:
+    hit:
+      on-karma-gain: <String>
+      on-karma-unchanged: <String>
+      on-karma-loss: <String>
+    kill:
+      on-karma-gain: <String>
+      on-karma-unchanged: <String>
+      on-karma-loss: <String>
+  pve:
+    hit:
+      on-karma-gain: <String>
+      on-karma-unchanged: <String>
+      on-karma-loss: <String>
+    kill:
+      on-karma-gain: <String>
+      on-karma-unchanged: <String>
+      on-karma-loss: <String>
+
 wanted:
-    enter: <String>
-    refresh: <String>
-    connect-refresh: <String>
-    exit: <String>
-    status:
-        innocent: <String>
-        wanted: <String>
-        innocent-short: <String>
-        wanted-short: <String>
-    check:
-        own: <String>
-        other: <String>
-    edit:
-        set-wanted: <String>
-        add-wanted: <String>
-        remove-wanted: <String>
-        reset-wanted: <String>
+  status:
+    innocent:
+      display: <String>
+      short: <String>
+    wanted:
+      display: <String>
+      short: <String>
+  event:
+    on-enter: <String>
+    on-refresh: <String>
+    on-exit: <String>
 ```
 
 ### Colours
