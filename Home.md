@@ -12,7 +12,7 @@ I am always okay with adding new default language files. feel free to propose Pu
 * [Commands and permissions](https://github.com/Rosstail/Karma/wiki/Commands-and-permissions)
 * [Language system and placeholders](https://github.com/Rosstail/Karma/wiki/Language-system-and-placeholders)
 * Managing Config :
-  * [Default config.yml]
+  * [Default config.yml](https://github.com/Rosstail/Karma/wiki/Default-config.yml)
   * [Splitting config.yml](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Splitting-config.yml)
   * [Karma](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Karma)
   * [Tiers](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Tiers)
