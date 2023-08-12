@@ -21,17 +21,17 @@ pvp:
     hit-duration: <String> #compatible with: [player_wanted_time] d h m s
     kill-duration: <String> #compatible with: [player_wanted_time] d h m s
     requirements:
-      on-karma-gain: false
-      on-karma-unchanged: false
-      on-karma-loss: true
+      on-karma-gain: <boolean>
+      on-karma-unchanged: <boolean>
+      on-karma-loss: <boolean>
       refresh: true
     cancel-karma-change:
       wanted:
-        on-karma-gain: true
-        on-karma-loss: false
+        on-karma-gain: <boolean>
+        on-karma-loss: <boolean>
       innocent:
-        on-karma-gain: false
-        on-karma-loss: true
+        on-karma-gain: <boolean>
+        on-karma-loss: <boolean>
   commands:
     kill-commands:
       command-name:
@@ -76,21 +76,16 @@ The delays are made to avoid spamming a player too much. You can set the amount 
 
 ### Wanted
 
-***
-## Kill commands
+The attacker of another player can be automatically set into a wanted state for an amount of time, time depending of if the attack just hurt or kills the victim. It is advised to use `[attacker_wanted_time]` then some values in days (Xd),  hours (Xh),  minutes (Xm) and seconds (Xh) in order to cumulate the wanted time. You can also use [now] but it is advised only for the kill.
+
+The requirements to use the `hit/kill-duration` must be set for if the attacker wins karma, lose karma, or even without change. An innocent plyaer should have the right to fight back a wanted player or player with low karma (assuming low karma is evil).
+
+Once a player is wanted, the `wanter.cancel-karma-change` section is useful to cancel karma changes from fights for the player. For example, you can forbid a player to reclaim karma from fights while wanted.
+
+Plus, `wanted.requirements.refresh` will extend/refresh the wanted time of the player if he keeps fighting players.
 
 ***
+### Commands
 
-* `wanted` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.
-* `wanted.countdown-on-disconnect` if enabled, a disconnected player will see his wanted time reduced over time. Else, the timer will be the same event after a huge period of disconnexion.
-* `wanted.duration` The time a player will stay in Wanted.
-* `wanted.max-duration` The maximum time of wanted a player can cumulate. be careful if you use player wanted time here, else the amount can be unreachable.
-For both `wanted.duration and wanted.max-duration`:
-1. Compatible with `%karma_player_wanted_time%`, `%timestamp%` and `%now%`. You can use xd Xh xm xs xms to add respectively days, hours, minutes, seconds and milliseconds if needed.
-2. `%karma_player_wanted_time%`, will be the highest value between timestamp and the player wanted-time.
-3. Use `%now%` or `%timestamp%` if you want to get the current time.
-* `wanted.conditions.on-karma-gain/unchanged/loss` will active or refresh the delay depending of the karma changes of player in a pvp fight
-* `wanted.conditions.refresh` If true, the wanted time will refresh if the player keep fighting players.
-* `wanted.cancel-karma-change` Cancels or not the karma changes from an attacker who attacks another if the karma increase or decrease.
-* `wanted.commands` Throws commands when a player enter, refresh (connect while wanted, keep doing reprehensible actions) or leave Wanted state. These commands use %player% placeholder exept for `wanted.commands.punish`
-* `wanted.commands.punish` commands are triggered if an innocent player with a tier that provides punish kills a wanted player. These commands can use %attacker% and %victim%.
+
+***
