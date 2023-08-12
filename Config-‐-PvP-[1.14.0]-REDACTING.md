@@ -62,8 +62,11 @@ Also, the attacker karma changes can trigger some things inside the `pvp.wanted`
 
 ***
 
-## Team systems 
-# REDACTING BOOKMARK
+### Team systems
+
+The team system allows to disable karma changes from fights depending of the "teams" of the two players.
+
+It is actually only compatible with the vanilla team system from minecraft, but many systems (Faction, Towny, etc) could be added later or through API.
 
 ***
 
@@ -71,17 +74,13 @@ Also, the attacker karma changes can trigger some things inside the `pvp.wanted`
 The delays are made to avoid spamming a player too much. You can set the amount in seconds. If you don't want to have any message from PvP, do not put message for the mob in the config file AND/OR just set the corresponding lines in commentary in your lang file, at `fight.pvp`
 ***
 
-## Wanted
+### Wanted
 
 ***
 ## Kill commands
 
 ***
-`hit-reward-expression` and `kill-reward-expression` are mathematical expressions that can use local placeholders to changes the attacker/killer karma dinamically.
-You can also use the placeholder `%karma_attacker_victim_tier_score%`, that be replaced by the value specified in `tiers.list.[attacker tier].score.[victim tier]` In the config.yml
 
-
-* `pvp.messages-delay.hit/kill` are the delay between messages on pvp fights to avoid spam.
 * `wanted` is a feature to punish player that attack another unlegitimaley and avoid bad karma changes for player that defend themselves.
 * `wanted.countdown-on-disconnect` if enabled, a disconnected player will see his wanted time reduced over time. Else, the timer will be the same event after a huge period of disconnexion.
 * `wanted.duration` The time a player will stay in Wanted.
