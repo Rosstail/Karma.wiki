@@ -33,8 +33,8 @@ pvp:
         on-karma-gain: <boolean>
         on-karma-loss: <boolean>
   commands:
-    kill-commands:
-      command-name:
+    kill:
+      command-list-name:
         requirements: # any requirement is ignored if empty
           guarantee: <boolean> # default true. If true, commands are sent before checking time periods and worldguard regions. Else, triggers if time periods and worldguard region check are good.
           attacker-tier :
@@ -87,5 +87,13 @@ Plus, `wanted.requirements.refresh` will extend/refresh the wanted time of the p
 ***
 ### Commands
 
+The `pvp.commands` section will perform commands upon fight between players. Actually only compatible upon killing, some features might be added later.
 
+You can create as many section you want. The commands are compatible with the placeholders (just replace [player_karma] by [attacker_karma] or [victim_karma] for example).
+
+You can also add requirements to execute the commands or not depending if the conditions are met. Every empty conditions are ignored. It is possible to check for the players karma, tier, or even wanted/innocent state.
+
+In that case, you can make a list of command that will be executer only if an high-tier player kills another wanted player.
+
+`pvp.commmands.kill.name.guarantee` (TRUE by default) will send the commands even if the karma change is cancelled (due to time period, worldguard flag...) if set to true. Else, the commands will only be executed if the karma change has occured. In all case, it can be used together with the other requirements.
 ***
