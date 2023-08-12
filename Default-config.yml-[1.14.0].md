@@ -184,7 +184,7 @@ pvp:
   wanted:
     hit-duration: "[player_wanted_time] 5m 15s" #compatible with: d h m s
     kill-duration: "[player_wanted_time] 1h 30m" #compatible with: d h m s
-    conditions:
+    requirements:
       on-karma-gain: false
       on-karma-unchanged: false
       on-karma-loss: true
