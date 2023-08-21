@@ -361,8 +361,8 @@ blocks:
         value: -5
         reset-overtime: true #Don't mess with the cultures !
     yellow_or_red_wool:
-      regex: "(RED | YELLOW)_WOOL" #regex. Replace block/section name
-      place: #Using a hoe tool to transform dirt to farmland
+      regex: "(RED|YELLOW)_WOOL" #regex. Replace block/section name
+      place:
         value: 1
     all_logs:
       regex: "*LOG" #* equals '(\w+)?' , it means "any characters"
