@@ -365,7 +365,7 @@ blocks:
       place: #Using a hoe tool to transform dirt to farmland
         value: 1
     all_logs:
-      regex: "*LOG" #* equals (\w+), it means "any characters"
+      regex: "*LOG" #* equals '(\w+)?' , it means "any characters"
       break:
         value: -0.1
     FIRE:
