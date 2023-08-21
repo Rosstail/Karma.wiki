@@ -81,7 +81,7 @@ tiers:
     citizen:
       display: "&fCitizen"
       short-display: "&f"
-      minimum: -149.99
+      minimum: -499.99
       maximum: 9999.99
       score:
         devil: 50
@@ -351,7 +351,7 @@ blocks:
   list:
     # https://minecraft-ids.grahamedgecombe.com/
     # Be careful to use the blocks name, not the item (carrot for item, CARROTS for block)
-    WHEAT:
+    WHEAT: #section name, can be block name
       break:
         data:
           age: #useful on crops
@@ -360,15 +360,14 @@ blocks:
               - 7
         value: -5
         reset-overtime: true #Don't mess with the cultures !
-    FARMLAND:
+    yellow_or_red_wool:
+      regex: "(RED | YELLOW)_WOOL" #regex. Replace block/section name
       place: #Using a hoe tool to transform dirt to farmland
         value: 1
-    TNT:
-      place:
-        value: -100
-        reset-overtime: true #Reset all the player overtimes timers. Default to false
+    all_logs:
+      regex: "*LOG" #* equals (\w+), it means "any characters"
       break:
-        value: 10
+        value: -0.1
     FIRE:
       place: #place fire (flint, fireball)
         value: -5
