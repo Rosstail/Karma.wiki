@@ -3,8 +3,11 @@
 | Permission | Description |
 | ---------- | ----------- |
 | karma.immune | Immune the player to karma changes from fights |
-| karma.command.* (OP) | Grants all commands permissions (OP) |
+| karma.command | Grants possibility to send commands |
+| karma.command.* (OP) | Grants all commands permissions (karma.commands included). (OP) |
 | karma.* (false) | Grants all permissions |
+
+If you remove **karma.command.*** from a group or a player but still want that some karma commands works, add **karma.command** then all the subcommands you need.
 ***
 
 # COMMANDS
@@ -14,8 +17,7 @@
 Default: true
 | Syntax | permission | Description |
 | ------ | ---------- | ----------- |
-| /karma |karma | Displays help |
-| /karma help | karma.command.help | Displays help |
+| /karma (help) | karma.command.help | Displays help |
 ***
 
 ### Check commands
