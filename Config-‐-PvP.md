@@ -14,6 +14,9 @@ pvp:
       enable: <boolean>
       same-team: <boolean> #cancel if players in the same scoreboard team
       other-team: <boolean>
+  send-message-on-karma-change: <boolean> # Sends message of karma changing while fighting
+  send-message-on-tier-change: <boolean> # Sends message of tierchanging while fighting
+  send-message-on-wanted-change: <boolean> # Sends message of wanted state while changing while fighting
   messages-delay: #seconds
     hit: <long>
     kill: <long>
