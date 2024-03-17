@@ -52,6 +52,7 @@ Description: Commands to edit some things on the plugin. Actually used to edit d
 | --disconnect | -d | Used to edit values of disconnected player |
 | --generate | -g | Used to set values of player without datas (used in conjonction of --disconnect) |
 | --override | -o | Used to bypass limitations such as karma limits or wanted time limit. |
+| --silent | -s | Do not send locale config message upon editing player's data (do not shut commands). |
 
 | Syntax | permission | Description |
 | ------ | ---------- | ----------- |
@@ -60,19 +61,19 @@ Description: Commands to edit some things on the plugin. Actually used to edit d
 | /karma edit player | karma.command.edit.player| List edit player commands. |
 | ------ | ---------- | ----------- |
 | /karma edit player karma | karma.command.edit.player.karma| List edit player karma commands. |
-| /karma edit player karma set [value] (-dog) | karma.command.edit.player.karma| Set karma of player. |
-| /karma edit player karma add [value] (-dog) | karma.command.edit.player.karma| Add karma to player. |
-| /karma edit player karma remove [value] (-dog) | karma.command.edit.player.karma| Remove karma from player. |
-| /karma edit player karma reset (-dg) | karma.command.edit.player.karma| Reset karma of player to default. |
+| /karma edit player karma set [value] (-dgos) | karma.command.edit.player.karma| Set karma of player. |
+| /karma edit player karma add [value] (-dgos) | karma.command.edit.player.karma| Add karma to player. |
+| /karma edit player karma remove [value] (-dgos) | karma.command.edit.player.karma| Remove karma from player. |
+| /karma edit player karma reset (-dgos) | karma.command.edit.player.karma| Reset karma of player to default. |
 | ------ | ---------- | ----------- |
 | /karma edit player tier | karma.command.edit.player.tier| list edit player tier commands. |
-| /karma edit player tier set [value] (-dg) | karma.command.edit.player.tier| Set default karma of selected tier to player. |
+| /karma edit player tier set [value] (-dgos) | karma.command.edit.player.tier| Set default karma of selected tier to player. |
 | ------ | ---------- | ----------- |
 | /karma edit player wanted | karma.command.edit.player.karma| List edit player karma commands. |
-| /karma edit player wanted set [value] (-dog) | karma.command.edit.player.wanted| Set wanted time of player. |
-| /karma edit player wanted add [value] (-dog) | karma.command.edit.player.wanted| Add wanted time to player. |
-| /karma edit player wanted remove [value] (-dog) | karma.command.edit.player.wanted| Remove karma from player. |
-| /karma edit player wanted reset (-dg) | karma.command.edit.player.wanted| Reset wanted time of player to 0. |
+| /karma edit player wanted set [value] (-dgos) | karma.command.edit.player.wanted| Set wanted time of player. |
+| /karma edit player wanted add [value] (-dgos) | karma.command.edit.player.wanted| Add wanted time to player. |
+| /karma edit player wanted remove [value] (-dgos) | karma.command.edit.player.wanted| Remove karma from player. |
+| /karma edit player wanted reset (-dgos) | karma.command.edit.player.wanted| Reset wanted time of player to 0. |
 ***
 
 ### Special commands
