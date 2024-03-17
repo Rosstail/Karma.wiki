@@ -92,7 +92,6 @@ tiers:
       commands:
         on-join:
           - "player[msg] &fYou are a [player_tier_display]&r."
-          - "bc [evalformat_[player_karma]+10] karma +10 formatted"
           - "player[msg-actionbar] &fYour previous Tier was [player_previous_tier_display] and the previous karma was [player_previous_karma]"
     vigilante:
       display: "&aVigilante"
@@ -110,7 +109,6 @@ tiers:
       commands:
         on-join:
           - "player[msg] &fYour are a [player_tier_display]&r."
-          - "bc [eval_[player_karma]*50] karma * 50 Double"
         on-join-up:
           - "player[msg] &bYou can help the police now."
         on-join-down:
@@ -131,9 +129,8 @@ tiers:
       commands:
         on-join:
           - "player[msg] &fYour wanted level is now [player_tier_display]&r."
-          - "bc [evalfloat_[player_karma]/2] karma /2 float"
         on-join-up:
-          - "player[msg] &bYou are got promoted from [player_previous_tier_display] &r."
+          - "player[msg] &bYou are got promoted from [player_previous_tier_display]&r."
     paragon:
       display: "&l&bParagon"
       short-display: "&l&b⚖"
@@ -178,6 +175,9 @@ pvp:
       enable: true
       same-team: true #cancel if players in the same scoreboard team
       other-team: false
+  send-message-on-karma-change: true
+  send-message-on-tier-change: true
+  send-message-on-wanted-change: true
   messages-delay: #seconds
     hit: 5
     kill: 10
@@ -232,7 +232,6 @@ pvp:
           victim-status: "WANTED"
         commands:
           - "jail [victim] jail [evalint_[victim_karma_abs]/1000]m"
-          - "bc [evalint_[victim_karma_abs]/1000]m karma_abs/1000 int"
           - "broadcast [victim] &ahas been arrested for [evalint_[victim_karma_abs]/1000] minutes by [attacker] !"
 
 pve:
@@ -361,7 +360,7 @@ blocks:
         value: -5
         reset-overtime: true #Don't mess with the cultures !
     yellow_or_red_wool:
-      regex: "(RED|YELLOW)_WOOL" #regex. Replace block/section name
+      regex: "(RED|YELLOW)_WOOL" #regex. Replace block/section name.
       place:
         value: 1
     all_logs:
@@ -376,6 +375,7 @@ blocks:
         value: 2
 
 shops:
+  enable: true
   list:
     first:
       display: "&aFirst"
@@ -387,7 +387,7 @@ shops:
       commands:
         - "bc [player] bought the first item from karma shop !"
     second:
-      display: "&9First"
+      display: "&9Second"
       description: "&fSecond Shop. Not usable by player"
       price: -500.0
       cost-reset-overtime: false
