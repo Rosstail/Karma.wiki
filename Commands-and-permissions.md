@@ -83,4 +83,4 @@ Default: false
 | Command | permission | Description |
 | ---------- | ---------- | ----------- |
 | /karma edit [expression] | karma.command.edit (OP) | Calculate an expression and send back the result. |
-| /karma reload | karma.command.reload (OP)| Reload the karma configuration files |
+| /karma reload (-s)| karma.command.reload (OP)| Reload the karma configuration files |
