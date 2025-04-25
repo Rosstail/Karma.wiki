@@ -16,138 +16,151 @@ You can add any language file inside the lang folder if Karma does not generate 
 Heres the structure of a lang file:
 
 ```yaml
-prefix: "&f[&aKarma&f]&r "
+prefix: "&f☯[&aKarma&f]&r "
 
 format:
-  datetime:
-  datetime-never:
-  countdown:  #use dd, d, hh, h, mm, m, ss, s between brackets {}
+  datetime: "yyyy-MM-dd HH:mm:ss"
+  datetime-never: "&7Never"
+  countdown: "{dd}d {HH}:{mm}:{ss}" #use dd, d, hh, h, mm, m, ss, s
 
 commands:
-  by-player-only:
-  permission-denied:
-  insert-player-name:
-  wrong-command:
-  wrong-value:
-  player-does-not-exist:
-  player-no-data:
+  by-player-only: "[prefix]Command must be sent by player."
+  permission-denied: "[prefix]You don't have permission for command [command] : [permission]."
+  insert-player-name: "[prefix]Insert player target name."
+  wrong-command: "[prefix]Wrong command."
+  wrong-value: "[prefix]Wrong value."
+  player-does-not-exist: "[prefix][player] does not exist."
+  player-no-data: "[prefix]No karma data for [player]."
   help:
-    header:
-    line:
+    header: "&b====== &6KARMA HELP &b======"
+    line: "&a► &6/[syntax] &8: &r[desc]"
   check:
-    desc:
+    desc: "Check player data"
     self:
-      desc:
+      desc: "Check your own data"
       result:
+      - "[prefix]Your data:"
+      - "&rTier [player_tier_display] &r| Karma: [player_karma]"
+      - "&rPrevious tier [player_previous_tier_display] &r| Previous karma: [player_previous_karma]"
+      - "&rStatus [player_wanted_status] &rfor: [player_wanted_status_short][player_wanted_time_delay_display]"
+      - "&rLast update on [player_last_update]&r."
     other:
-      desc:
+      desc: "Check data of selected player"
       result:
+        - "[prefix][player] data:"
+        - "&rCurrently [player_status]"
+        - "&rTier [player_tier_display] &r| Karma: [player_karma]"
+        - "&rPrevious tier [player_previous_tier_display] &r| previous karma: [player_previous_karma]"
+        - "&rStatus [player_wanted_status] &rfor: [player_wanted_status_short][player_wanted_time_delay_display]"
+        - "&rLast update on [player_last_update]&r."
   edit:
-    desc:
+    desc: "Edit command."
     player:
-      desc: <String>
-      disconnected-player: <String>
-      player-no-data: <String>
-      out-of-bounds: <String>
+      desc: "Edit data of player"
+      disconnected-player: "[prefix][player] is disconnected. Use -d or --disconnect to force update."
+      player-no-data: "[prefix]No karma data for [player]. Use -g or --generate to generate data of player."
+      out-of-bounds: "[prefix]Value is out of bounds. Use -o or --override to ignore these limits."
       karma:
-        desc: <String>
+        desc: "Edit karma of player"
         set:
-          desc: <String>
-          result: <String>
+          desc: "Set karma value to selected player."
+          result: "[prefix]Set karma to [player_karma] for [player]."
         add:
-          desc: <String>
-          result: <String>
+          desc: "Add value to current player karma."
+          result: "[prefix]Added [player_diff_karma] karma for [player]. Final [player_karma]."
         remove:
-          desc: <String>
-          result: <String>
+          desc: "Remove value to current player karma."
+          result: "[prefix]Removed [player_diff_karma] karma for [player]. Final [player_karma]."
         reset:
-          desc: <String>
-          result: <String>
+          desc: "Reset karma of player to default."
+          result: "[prefix]Reset karma for [player]. Final [player_karma]."
       tier:
-        desc: <String>
+        desc: "Edit tier of player"
         set:
-          desc: <String>
-          result: <String>
+          desc: "Set tier with default karma to selected player"
+          result: "[prefix]Set tier [player_tier_display] for [player]."
       wanted:
-        desc: <String>
+        desc: "Edit wanted time of player"
         set:
-          desc: <String>
-          result: <String>
+          desc: "Set current wanted time to player."
+          result: "[prefix]Set wanted time of [player] to [player_wanted_time_delay_display]. Status: [player_wanted_status]."
         add:
-          desc: <String>
-          result: <String>
+          desc: "Add time to current wanted time of player."
+          result: "[prefix]added [value] wanted time of [player] to [player_wanted_time_delay_display]. Status: [player_wanted_status]."
         remove:
-          desc: <String>
-          result: <String>
+          desc: "Remove time from current wanted time of player."
+          result: "[prefix]Removed [value] wanted time of [player] to [player_wanted_time_delay_display]. Status: [player_wanted_status]."
         reset:
-          desc: <String>
-          result: <String>
+          desc: "Reset wanted of player."
+          result: "[prefix]Reset wanted time and status of [player]."
   shop:
-    header: <String>
-    line: <String>
-    not-exist: <String>
+    header: "&b====== &6KARMA SHOP &b======"
+    line: "  &6► &9[shop_display] &8: &r\n[shop_description]"
+    not-exist: "[prefix]&cThis shop does not exist."
+    footer: "&9================================"
     buy:
-      desc: <String>
-      success: <String>
-      failure: <String>
+      desc: "Buy content of shop."
+      success: "[prefix]&aTransaction successful."
+      failure: "[prefix]&cTransaction failed."
   reload:
-    desc: <String>
-    result: <String>
+    desc: "Reload current karma config."
+    result: "[prefix]Reloaded config."
   save:
-    desc: <String>
-    result: <String>
+    desc: "Save instantly all online players data to storage."
+    result: "[prefix]Manually saved data of [amount] players."
   eval:
-    desc: <String>
-    result: <String>
+    desc: "Calculate a mathematical expression."
+    result: "[prefix]Expression: [expression] = [result]"
 
 storage:
-  type: <String>
+  type: "[prefix]Use [type] storage type."
 
 player:
-  online: <String>
-  offline: <String>
+  online: "&aONLINE"
+  offline: "&8OFFLINE"
 
 karma:
-  on-change: <String>
+  on-change: "[prefix]Your karma is now: [player_karma]."
 
 tier:
-  on-change: <String>
+  on-change: "[prefix]Your tier has been set to [player_tier_display]."
   none:
-    display: <String>
-    short-display: <String>
+    display: "&7None"
+    short-display: "&7"
 
-fight: #ALL OPTIONAL HERE
+fight:
   pvp:
     hit:
-      on-karma-gain: <String>
-      on-karma-unchanged: <String>
-      on-karma-loss: <String>
+      on-karma-gain: "[prefix]You won [attacker_karma_diff] karma by hitting [victim]."
+      on-karma-unchanged: "[prefix]You hit [victim] without karma change."
+      on-karma-loss: "[prefix]You lose [attacker_karma_diff] karma by hitting [victim]."
     kill:
-      on-karma-gain: <String>
-      on-karma-unchanged: <String>
-      on-karma-loss: <String>
+      on-karma-gain: "[prefix]You won [attacker_karma_diff] karma by killing [victim]."
+      on-karma-unchanged: "[prefix]You have killed [victim] without karma change."
+      on-karma-loss: "[prefix]You lose [attacker_karma_diff] karma by killing [victim]."
   pve:
     hit:
-      on-karma-gain: <String>
-      on-karma-unchanged: <String>
-      on-karma-loss: <String>
+      on-karma-gain: "[prefix]You won [reward] karma by hitting [victim]."
+      on-karma-unchanged: "[prefix]You hit [victim] without karma change."
+      on-karma-loss: "[prefix]You lose [reward] karma by hitting [victim]."
     kill:
-      on-karma-gain: <String>
-      on-karma-unchanged: <String>
-      on-karma-loss: <String>
+      on-karma-gain: "[prefix]You won [reward] karma by killing [victim]."
+      on-karma-unchanged: "[prefix]You have killed [victim] without karma change."
+      on-karma-loss: "[prefix]You lose [reward] karma by killing [victim]."
 
 wanted:
   status:
     innocent:
-      display: <String>
-      short: <String>
+      display: "&fInnocent"
+      short: "&f"
     wanted:
-      display: <String>
-      short: <String>
+      display: "&4&lWANTED"
+      short: "&4⚠"
   event:
-    on-enter: <String>
-    on-refresh: <String>
-    on-exit: <String>
+    on-enter: "[msg-title]{#FF0000}WANTED
+    [msg-subtitle]You are actively wanted."
+    on-refresh: "[msg-actionbar][prefix]&cYour wanted status is refreshed."
+    on-exit: "[prefix]&aYou are no longer wanted."
 ```
 
 ### Fallback system
