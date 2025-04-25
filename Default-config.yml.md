@@ -351,7 +351,7 @@ blocks:
   list:
     # https://minecraft-ids.grahamedgecombe.com/
     # Be careful to use the blocks name, not the item (carrot for item, CARROTS for block)
-    WHEAT: #section name, can be block name
+    WHEAT: #section name, any block containing WHEAT in its name
       break:
         data:
           age: #useful on crops
@@ -368,7 +368,12 @@ blocks:
       regex: "*LOG" #* equals '(\w+)?' , it means "any characters"
       break:
         value: -0.1
+    any-starting-by-mossy:
+      regex: "^mossy"
+      break:
+        value: 2
     FIRE:
+      regex: "^FIRE$" # Does not affect any other block with fire such as FIRECAMP ^ for begin $ for end
       place: #place fire (flint, fireball)
         value: -5
         reset-overtime: true #Reset all the player overtimes timers. Default to false
@@ -378,22 +383,26 @@ blocks:
 shops:
   enable: true
   list:
-    first:
+    diamond-vs-karma:
       display: "&aFirst"
-      description: "&fFirst Shop. Usable by player"
+      description:
+        - "    &ePrice&8: &a[shop_price]&r☯"
+        - "    &eMin/Max karma&8: &a[shop_min_karma]&r☯&8~&a[shop_max_karma]&r☯"
       price: 1000.0
       cost-reset-overtime: false
       min-karma: 1000
-      send-by: PLAYER #PLAYER / CONSOLE / BOTH
       commands:
-        - "bc [player] bought the first item from karma shop !"
-    second:
+        - "give [player] diamond 3"
+        - "bc [player] bought 3 diamonds throught the karma shop !"
+    levitation-and-karma:
       display: "&9Second"
-      description: "&fSecond Shop. Not usable by player"
+      description:
+        - "    &ePrice&8: &c[shop_price]&r☯"
+        - "    &eMin/Max karma&8: &c[shop_min_karma]&r☯&8~&c[shop_max_karma]&r☯"
       price: -500.0
       cost-reset-overtime: false
       max-karma: -500
-      send-by: CONSOLE #PLAYER / CONSOLE / BOTH
       commands:
-        - "bc [player] bought the second item from karma shop !"
+        - "minecraft:effect give [player] minecraft:levitation 5"
+        - "bc [player] got 5 seconds of LEVITATION and gained 500 karma from shop !"
 ```
