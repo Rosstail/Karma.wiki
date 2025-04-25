@@ -22,6 +22,7 @@ I am always okay with adding new default language files. feel free to propose Pu
   * [PvE](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-PvE)
   * [Overtime schedule](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Overtime-schedule)
   * [Blocks placing and breaking](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Blocks-placing-and-breaking)
+  * [Shop](https://github.com/Rosstail/Karma/wiki/Config-%E2%80%90-Karma-shop)
 * [Worldguard flags](https://github.com/Rosstail/Karma/wiki/Worldguard-flags)
 * [Scoreboard system](https://github.com/Rosstail/Karma/wiki/Scoreboard-system)
 
